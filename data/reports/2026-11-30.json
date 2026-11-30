@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:06:07.490Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 150.49,
+      "chg1d": 0.8,
+      "chg5d": 3.09,
+      "chg1m": -30.13,
+      "rsi": 38.1,
+      "macdHist": -0.092,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "NVDA Stock: Cathie Wood Sees 25% Five-Year Returns, CEO Jensen Huang Faces Congress In High-Stakes AI Week",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-cathie-wood-sees-25-five-year-returns-ceo-jensen-huang-faces-congress-in-high-stakes-ai-week/cNR4TIsR9nv?.tsrc=rss",
+          "date": "2026-11-30T04:37:24.000Z"
+        },
+        {
+          "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+          "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
+          "date": "2026-11-30T04:06:27.000Z"
+        },
+        {
+          "title": "Here's Why the AI Stock Meltdown Has Created a Generational Buying Opportunity",
+          "link": "https://www.fool.com/investing/2026/11/29/here-s-why-the-ai-stock-meltdown-has-created-a-generational-buying-opportunity/?.tsrc=rss",
+          "date": "2026-11-30T03:50:02.000Z"
+        },
+        {
+          "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr?.tsrc=rss",
+          "date": "2026-11-30T03:14:19.000Z"
+        },
+        {
+          "title": "Why One Billionaire Tech Investor Was Loading Up on These \"Magnificent Seven\" Stocks",
+          "link": "https://www.fool.com/investing/2026/11/29/why-one-billionaire-tech-investor-was-loading-up-on-these-magnificent-seven-stocks/?.tsrc=rss",
+          "date": "2026-11-30T03:05:02.000Z"
+        },
+        {
+          "title": "NVDA, ANT Stocks: Retail Rotates $4.4B Capital Into These 2 Tech Giants From Other Names In November",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nvda-ant-stock-retail-buying-4-4-billion-november/cNRECJ3R9nA?.tsrc=rss",
+          "date": "2026-11-30T02:46:51.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 400,
+      "chg1d": 5.22,
+      "chg5d": 6.83,
+      "chg1m": -1.04,
+      "rsi": 56.4,
+      "macdHist": 0.659,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "Samsung takes on Tesla over a 2-hour daily household problem",
+          "link": "https://www.thestreet.com/technology/samsung-takes-on-tesla-over-a-2-hour-daily-household-problem?.tsrc=rss",
+          "date": "2026-11-30T03:47:00.000Z"
+        },
+        {
+          "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html?.tsrc=rss",
+          "date": "2026-11-30T03:32:30.000Z"
+        },
+        {
+          "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
+          "link": "https://www.fool.com/investing/2026/11/29/if-spacex-buys-tesla-at-a-30-premium-a-10000-tesla-stake-would-turn-into-this-many-spacex-shares/?.tsrc=rss",
+          "date": "2026-11-30T02:25:02.000Z"
+        },
+        {
+          "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8?.tsrc=rss",
+          "date": "2026-11-30T01:51:13.000Z"
+        },
+        {
+          "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+          "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF?.tsrc=rss",
+          "date": "2026-11-30T01:48:02.000Z"
+        },
+        {
+          "title": "Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms",
+          "link": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-merger-reportedly-cost-320b-more-starcloud-ceo-elon-musk-wait-terms/cNREUbbR9nV?.tsrc=rss",
+          "date": "2026-11-30T01:22:43.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 358.54,
+      "chg1d": 0.83,
+      "chg5d": 2.67,
+      "chg1m": 4.28,
+      "rsi": 60.2,
+      "macdHist": 0.214,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+          "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF?.tsrc=rss",
+          "date": "2026-11-30T01:48:02.000Z"
+        },
+        {
+          "title": "OpenAI just fired back at Apple with a serious claim",
+          "link": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim?.tsrc=rss",
+          "date": "2026-11-30T01:03:00.000Z"
+        },
+        {
+          "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+          "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
+          "date": "2026-11-29T19:17:00.000Z"
+        },
+        {
+          "title": "The Phone Company That Started Building Cars",
+          "link": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte?.tsrc=rss",
+          "date": "2026-11-29T15:32:49.000Z"
+        },
+        {
+          "title": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
+          "link": "https://247wallst.com/investing/2026/11/28/apple-just-closed-at-a-record-high-the-700-shares-a-66-year-old-bought-10-years-ago-are-now-worth-1-million-and-pay-him-252-a-month-selling-it-all-at-once-would-cost-183000-in-federal-tax/?.tsrc=rss",
+          "date": "2026-11-29T04:23:00.000Z"
+        },
+        {
+          "title": "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake",
+          "link": "https://www.tikr.com/blog/openai-countersues-apple-saying-it-pushed-suppliers-to-shun-its-jony-ive-devices-heres-whats-at-stake?ref=yahoofinance&tlnk=yf-261129-3284fwwp&.tsrc=rss",
+          "date": "2026-11-29T04:12:40.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 492.85,
+      "chg1d": 0.6,
+      "chg5d": -1.09,
+      "chg1m": -7.19,
+      "rsi": 40.4,
+      "macdHist": -3.712,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+          "link": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html?.tsrc=rss",
+          "date": "2026-11-30T02:20:00.000Z"
+        },
+        {
+          "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html?.tsrc=rss",
+          "date": "2026-11-29T23:39:03.000Z"
+        },
+        {
+          "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+          "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
+          "date": "2026-11-29T19:17:00.000Z"
+        },
+        {
+          "title": "Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
+          "link": "https://247wallst.com/investing/2026/11/29/billionaire-steve-cohens-point72-grew-its-microsoft-stake-from-31522-shares-to-2-06-million/?.tsrc=rss",
+          "date": "2026-11-29T18:31:12.000Z"
+        },
+        {
+          "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
+          "link": "https://finance.yahoo.com/technology/articles/microsoft-msft-drawn-us-air-180623231.html?.tsrc=rss",
+          "date": "2026-11-29T18:06:23.000Z"
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’",
+          "link": "https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/?.tsrc=rss",
+          "date": "2026-11-29T16:57:36.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 274.96,
+      "chg1d": 0.68,
+      "chg5d": 0.84,
+      "chg1m": -15.37,
+      "rsi": 38.3,
+      "macdHist": 0.785,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr?.tsrc=rss",
+          "date": "2026-11-30T03:14:19.000Z"
+        },
+        {
+          "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+          "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/?.tsrc=rss",
+          "date": "2026-11-29T22:17:16.000Z"
+        },
+        {
+          "title": "What Amazon Is Really Buying in Its Decart Deal",
+          "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/?.tsrc=rss",
+          "date": "2026-11-29T21:50:02.000Z"
+        },
+        {
+          "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
+          "link": "https://www.fool.com/investing/2026/11/29/3-reasons-to-buy-and-hold-alphabet-stock-right-now/?.tsrc=rss",
+          "date": "2026-11-29T21:20:02.000Z"
+        },
+        {
+          "title": "California’s billionaire tax failed, but the real wealth-tax experiment is happening in Florida — ‘the laws of economics remain undefeated’",
+          "link": "https://finance.yahoo.com/economy/policy/articles/california-billionaire-tax-failed-real-201121600.html?.tsrc=rss",
+          "date": "2026-11-29T20:11:21.000Z"
+        },
+        {
+          "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+          "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
+          "date": "2026-11-29T19:17:00.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
