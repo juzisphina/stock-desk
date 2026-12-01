@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T06:02:18.135Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 152.55,
+      "chg1d": 1.37,
+      "chg5d": 21.52,
+      "chg1m": -28.6,
+      "rsi": 39.3,
+      "macdHist": 0.558,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-test-analyst-key-levels-to-watch-jensen-huang-congress/cNPC6QDR98r?.tsrc=rss",
+          "date": "2026-12-01T05:06:57.000Z"
+        },
+        {
+          "title": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
+          "link": "https://finance.yahoo.com/technology/ai/articles/did-nvidia-ai-chips-reach-042644341.html?.tsrc=rss",
+          "date": "2026-12-01T04:26:44.000Z"
+        },
+        {
+          "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next.",
+          "link": "https://www.fool.com/investing/2026/11/30/nvidia-just-had-its-best-day-since-2003-history-says-this-is-what-happens-next/?.tsrc=rss",
+          "date": "2026-12-01T04:25:02.000Z"
+        },
+        {
+          "title": "Anthony Scaramucci Predicts Trump Will ‘Preemptively’ Pardon Nvidia CEO Jensen Huang: Are Crypto Bettors Buying It?",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/11/63732864/anthony-scaramucci-predicts-trump-will-preemptively-pardon-nvidia-ceo-jensen-huang-are-crypto-bettors-buying-it?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "date": "2026-12-01T04:20:44.000Z"
+        },
+        {
+          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+          "link": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
+          "date": "2026-12-01T03:34:22.000Z"
+        },
+        {
+          "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-after-november-rout-be-lulu-ibrx-rbrk/cNPCxnfR98N?.tsrc=rss",
+          "date": "2026-12-01T03:25:18.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 413.73,
+      "chg1d": 3.43,
+      "chg5d": 19.64,
+      "chg1m": 2.59,
+      "rsi": 60,
+      "macdHist": 2.444,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+          "link": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
+          "date": "2026-12-01T03:34:22.000Z"
+        },
+        {
+          "title": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-3-5-trillion-033018391.html?.tsrc=rss",
+          "date": "2026-12-01T03:30:18.000Z"
+        },
+        {
+          "title": "Kimbal Musk Sees Tesla-SpaceX Combine Among 'Few Winners' In AI, Backs Space Data Centers: 'If Anyone Can Do It, My Brother Can'",
+          "link": "https://finance.yahoo.com/technology/ai/articles/kimbal-musk-sees-tesla-spacex-033006870.html?.tsrc=rss",
+          "date": "2026-12-01T03:30:06.000Z"
+        },
+        {
+          "title": "Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner",
+          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-no-part-tesla-spacex-merger-kimbal-musk-deal-ai-winner/cNPCuwuR981?.tsrc=rss",
+          "date": "2026-12-01T01:42:59.000Z"
+        },
+        {
+          "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6 Pick.",
+          "link": "https://www.fool.com/investing/2026/11/30/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-6-pick/?.tsrc=rss",
+          "date": "2026-12-01T00:05:01.000Z"
+        },
+        {
+          "title": "Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash",
+          "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-split-ives-calls-potential-tsla-spcx-merger-positive-for-both-names-gerber-says-it-will-be-a-wash/cNR4HLPR98W?.tsrc=rss",
+          "date": "2026-11-30T23:29:06.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 354,
+      "chg1d": -1.27,
+      "chg5d": 3.34,
+      "chg1m": 1.46,
+      "rsi": 55.2,
+      "macdHist": 0.106,
+      "macdTrend": "多頭減弱",
+      "news": [
+        {
+          "title": "Is Jensen Huang's week in Washington a clearing event?",
+          "link": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html?.tsrc=rss",
+          "date": "2026-11-30T18:55:17.000Z"
+        },
+        {
+          "title": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
+          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-plans-to-bet-against-panw-and-crwd-while-revealing-10-short-positions/cNR4AKTR98O?.tsrc=rss",
+          "date": "2026-11-30T21:00:25.000Z"
+        },
+        {
+          "title": "Apple Partners With CNN, BBC and AP to Upgrade Siri AI",
+          "link": "https://finance.yahoo.com/technology/ai/articles/apple-partners-cnn-bbc-ap-175623965.html?.tsrc=rss",
+          "date": "2026-11-30T17:56:23.000Z"
+        },
+        {
+          "title": "Sports Technology - Global Strategic Business Report 2026: Capitalize on 18.7% CAGR and a US$57.5 Billion Market by 2032; Benchmark Apple, Cisco, IBM, Adidas AG and Samsung",
+          "link": "https://finance.yahoo.com/technology/articles/sports-technology-global-strategic-business-160300021.html?.tsrc=rss",
+          "date": "2026-11-30T16:03:00.000Z"
+        },
+        {
+          "title": "Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones",
+          "link": "https://finance.yahoo.com/m/b0aceaba-ba67-31c1-ae38-35e1ddf65e44/apple%2C-amgen-lead-5-dow-jones.html?.tsrc=rss",
+          "date": "2026-11-30T16:01:18.000Z"
+        },
+        {
+          "title": "Global Hybrid Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 17.5% CAGR Through 2030 as NVIDIA, AMD, Intel, Apple and Arm Accelerate AI, Edge and Cloud Computing",
+          "link": "https://finance.yahoo.com/technology/ai/articles/global-hybrid-graphics-processing-unit-154300178.html?.tsrc=rss",
+          "date": "2026-11-30T15:43:00.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 487.2,
+      "chg1d": -1.15,
+      "chg5d": 0.55,
+      "chg1m": -8.1,
+      "rsi": 38.2,
+      "macdHist": -3.451,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Is oversupply contributing to rising GPU prices, falling token costs?",
+          "link": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss",
+          "date": "2026-11-30T22:06:21.000Z"
+        },
+        {
+          "title": "Is Jensen Huang's week in Washington a clearing event?",
+          "link": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html?.tsrc=rss",
+          "date": "2026-11-30T18:55:17.000Z"
+        },
+        {
+          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+          "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+          "date": "2026-12-01T03:20:02.000Z"
+        },
+        {
+          "title": "NICE (TASE:NICE) Expands Microsoft AI Tie Up As Undervalued View Stays In Focus",
+          "link": "https://finance.yahoo.com/technology/ai/articles/nice-tase-nice-expands-microsoft-201502072.html?.tsrc=rss",
+          "date": "2026-11-30T20:15:02.000Z"
+        },
+        {
+          "title": "Micron & 2 Profitable AI Stocks With Huge Upside Potential",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/micron-2-profitable-ai-stocks-190000965.html?.tsrc=rss",
+          "date": "2026-11-30T19:00:00.000Z"
+        },
+        {
+          "title": "Tech Outages Are Disrupting Shoppers; Your Media Plan Might Be Next",
+          "link": "https://www.mediapost.com/publications/article/419749/tech-outages-are-disrupting-shoppers-your-media-p.html?.tsrc=rss",
+          "date": "2026-11-30T18:32:44.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 295.16,
+      "chg1d": 7.35,
+      "chg5d": 11.26,
+      "chg1m": 4,
+      "rsi": 51.1,
+      "macdHist": 2.255,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-chip-demand-035044793.html?.tsrc=rss",
+          "date": "2026-12-01T03:50:44.000Z"
+        },
+        {
+          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+          "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+          "date": "2026-12-01T03:20:02.000Z"
+        },
+        {
+          "title": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure",
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-quantum-research-raises-long-031745776.html?.tsrc=rss",
+          "date": "2026-12-01T03:17:45.000Z"
+        },
+        {
+          "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html?.tsrc=rss",
+          "date": "2026-12-01T02:23:33.000Z"
+        },
+        {
+          "title": "Most Asian stocks rise as traders build on tech rebound",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html?.tsrc=rss",
+          "date": "2026-12-01T02:12:34.000Z"
+        },
+        {
+          "title": "Why Moving Fast is the Secret",
+          "link": "https://myfirstmillion.videonest.co/videos/2509689/why-moving-fast-is-the-secret-aJRtLCdOT4?.tsrc=rss",
+          "date": "2026-11-30T23:34:58.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
