@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:57:51.653Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 156.67,
+      "chg1d": 2.7,
+      "chg5d": -5.08,
+      "chg1m": -23.44,
+      "rsi": 41.8,
+      "macdHist": 1.346,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
+          "link": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-bytedance-shift-nvidia-052402523.html?.tsrc=rss",
+          "date": "2026-12-02T05:24:02.000Z"
+        },
+        {
+          "title": "StoneX Stock And FX Trading Platforms Worth Watching As Currency Volatility Returns",
+          "link": "https://finance.yahoo.com/markets/currencies/articles/stonex-stock-fx-trading-platforms-051705341.html?.tsrc=rss",
+          "date": "2026-12-02T05:17:05.000Z"
+        },
+        {
+          "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company?",
+          "link": "https://www.fool.com/investing/2026/12/01/is-nvidia-stock-a-buy-as-the-white-house-reportedly-eyes-a-stake-in-the-company/?.tsrc=rss",
+          "date": "2026-12-02T05:07:01.000Z"
+        },
+        {
+          "title": "Huang Testifies to Congress While Share Rise, Says He Never Knowingly Compromised US Security",
+          "link": "https://beincrypto.com/huang-testifies-congress-nvidia-stock-reaction/?.tsrc=rss",
+          "date": "2026-12-02T05:02:00.000Z"
+        },
+        {
+          "title": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters",
+          "link": "https://finance.yahoo.com/technology/ai/articles/asian-stocks-lose-momentum-nvidia-045452618.html?.tsrc=rss",
+          "date": "2026-12-02T04:54:52.000Z"
+        },
+        {
+          "title": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
+          "link": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-044303624.html?.tsrc=rss",
+          "date": "2026-12-02T04:43:03.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 424.46,
+      "chg1d": 2.59,
+      "chg5d": 10.12,
+      "chg1m": 6.17,
+      "rsi": 62.6,
+      "macdHist": 4.108,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Is Jensen Huang Nvidia's biggest risk?",
+          "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
+          "date": "2026-12-01T21:44:35.000Z"
+        },
+        {
+          "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
+          "link": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html?.tsrc=rss",
+          "date": "2026-12-01T21:10:48.000Z"
+        },
+        {
+          "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+          "link": "https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/?.tsrc=rss",
+          "date": "2026-12-02T03:33:02.000Z"
+        },
+        {
+          "title": "‘China Doesn’t Operate That Way’: Daniel Newman Reacts to Jensen Huang’s Warning, Says Beijing Didn’t Skip EVs Over Tesla, Won’t Skip AI Over Nvidia",
+          "link": "https://finance.yahoo.com/technology/ai/articles/china-doesn-t-operate-way-032154968.html?.tsrc=rss",
+          "date": "2026-12-02T03:21:54.000Z"
+        },
+        {
+          "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
+          "date": "2026-12-01T22:54:47.000Z"
+        },
+        {
+          "title": "Musk Says FSD V15’s Leap Is “25 Times,” Not 25%. Tesla’s Robotaxi Rivals Should Pay Attention",
+          "link": "https://www.tikr.com/blog/musk-says-fsd-v15s-leap-is-25-times-not-25-teslas-robotaxi-rivals-should-pay-attention?ref=yahoofinance&tlnk=yf-261201-6pfj64r7&.tsrc=rss",
+          "date": "2026-12-01T22:20:30.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 351.19,
+      "chg1d": -0.79,
+      "chg5d": 0.6,
+      "chg1m": 1.9,
+      "rsi": 52.3,
+      "macdHist": -0.176,
+      "macdTrend": "死亡交叉",
+      "news": [
+        {
+          "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
+          "link": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html?.tsrc=rss",
+          "date": "2026-12-02T00:05:42.000Z"
+        },
+        {
+          "title": "Apple (AAPL) Stock Sees Modest Fair Value Lift As Analysts Split On Margins",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-sees-modest-001554726.html?.tsrc=rss",
+          "date": "2026-12-02T00:15:54.000Z"
+        },
+        {
+          "title": "Is Apple the Safe Haven in This AI Sell-Off?",
+          "link": "https://www.fool.com/investing/2026/12/01/is-apple-the-safe-haven-in-this-ai-sell-off/?.tsrc=rss",
+          "date": "2026-12-01T23:17:01.000Z"
+        },
+        {
+          "title": "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
+          "link": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html?.tsrc=rss",
+          "date": "2026-12-01T23:55:13.000Z"
+        },
+        {
+          "title": "‘China Doesn’t Operate That Way’: Daniel Newman Reacts to Jensen Huang’s Warning, Says Beijing Didn’t Skip EVs Over Tesla, Won’t Skip AI Over Nvidia",
+          "link": "https://finance.yahoo.com/technology/ai/articles/china-doesn-t-operate-way-032154968.html?.tsrc=rss",
+          "date": "2026-12-02T03:21:54.000Z"
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
+          "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
+          "date": "2026-12-02T00:43:56.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 475.46,
+      "chg1d": -2.41,
+      "chg5d": -3.46,
+      "chg1m": -8.9,
+      "rsi": 34.2,
+      "macdHist": -3.801,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
+          "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
+          "date": "2026-12-02T00:43:56.000Z"
+        },
+        {
+          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+          "link": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
+          "date": "2026-12-01T22:22:50.000Z"
+        },
+        {
+          "title": "Satya Nadella’s Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
+          "link": "https://247wallst.com/investing/2026/12/01/satya-nadellas-microsoft-offered-60000-employees-a-buyout-a-57-year-old-who-takes-it-could-owe-9000-for-rolling-her-1-million-401k-into-an-ira/?.tsrc=rss",
+          "date": "2026-12-02T02:13:00.000Z"
+        },
+        {
+          "title": "Soprano Expands Microsoft Entra MFA Support with Launch of Bring Your Own Telephony",
+          "link": "https://finance.yahoo.com/technology/articles/soprano-expands-microsoft-entra-mfa-000700650.html?.tsrc=rss",
+          "date": "2026-12-02T00:07:00.000Z"
+        },
+        {
+          "title": "Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It.",
+          "link": "https://www.fool.com/investing/2026/12/01/microsoft-stock-is-now-down-for-2026-here-s-where-i-stand-on-it/?.tsrc=rss",
+          "date": "2026-12-01T23:39:02.000Z"
+        },
+        {
+          "title": "Tech fails now do more economic harm than many natural disasters",
+          "link": "https://www.cbsnews.com/news/tech-outages-november-2026/?.tsrc=rss",
+          "date": "2026-12-01T22:08:34.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 299.98,
+      "chg1d": 1.63,
+      "chg5d": 6.34,
+      "chg1m": 7.2,
+      "rsi": 53.6,
+      "macdHist": 3.475,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Warren Buffett dies aged 96",
+          "link": "https://uk.finance.yahoo.com/news/warren-buffett-dies-aged-96-232509903.html?.tsrc=rss",
+          "date": "2026-12-01T23:25:09.000Z"
+        },
+        {
+          "title": "Deutsche Bank doubles down on SpaceX as Google eyes more compute",
+          "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-doubles-down-on-spacex-as-google-eyes-more-compute?.tsrc=rss",
+          "date": "2026-12-02T04:33:00.000Z"
+        },
+        {
+          "title": "Review & Preview: Warren Buffett Dies at 96",
+          "link": "https://finance.yahoo.com/m/e08810a6-938a-37a0-9fe6-9113157e0f10/review-%26-preview%3A-warren.html?.tsrc=rss",
+          "date": "2026-12-02T01:07:00.000Z"
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
+          "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
+          "date": "2026-12-02T00:43:56.000Z"
+        },
+        {
+          "title": "Warren Buffett Passes Just 74 Days After Stepping Down From Berkshire",
+          "link": "https://247wallst.com/investing/2026/12/01/warren-buffett-passes-just-74-days-after-stepping-down-from-berkshire/?.tsrc=rss",
+          "date": "2026-12-02T00:22:44.000Z"
+        },
+        {
+          "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
+          "link": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html?.tsrc=rss",
+          "date": "2026-12-02T00:22:37.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
