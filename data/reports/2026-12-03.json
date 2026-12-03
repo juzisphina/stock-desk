@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T06:07:39.082Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 151.72,
+      "chg1d": -3.16,
+      "chg5d": -2.36,
+      "chg1m": -24.91,
+      "rsi": 39.7,
+      "macdHist": 1.597,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
+          "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html?.tsrc=rss",
+          "date": "2026-12-03T03:11:14.000Z"
+        },
+        {
+          "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
+          "link": "https://finance.yahoo.com/technology/ai/articles/dayone-data-centers-moves-cut-051621038.html?.tsrc=rss",
+          "date": "2026-12-03T05:16:21.000Z"
+        },
+        {
+          "title": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
+          "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
+          "date": "2026-12-03T05:14:50.000Z"
+        },
+        {
+          "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
+          "link": "https://www.thestreet.com/investing/stocks/jim-cramer-flags-a-very-tough-call-for-nvidia-stock-investors?.tsrc=rss",
+          "date": "2026-12-03T05:03:00.000Z"
+        },
+        {
+          "title": "Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'",
+          "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-wants-china-hooked-043427519.html?.tsrc=rss",
+          "date": "2026-12-03T04:34:27.000Z"
+        },
+        {
+          "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html?.tsrc=rss",
+          "date": "2026-12-03T04:32:44.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 424.59,
+      "chg1d": 0.03,
+      "chg5d": 10.37,
+      "chg1m": 5.14,
+      "rsi": 62.7,
+      "macdHist": 4.921,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Tesla (TSLA) Faces Chip Venture Delays As Fremont Racism Case Adds Fresh Risk",
+          "link": "https://finance.yahoo.com/technology/ai/articles/tesla-tsla-faces-chip-venture-031910564.html?.tsrc=rss",
+          "date": "2026-12-03T03:19:10.000Z"
+        },
+        {
+          "title": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
+          "link": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-axes-car-chip-memory-snag-intel-backup-bofa-spacex-deal-premium/cN55anSR9qJ?.tsrc=rss",
+          "date": "2026-12-03T03:14:09.000Z"
+        },
+        {
+          "title": "Automakers are axing these popular cars and SUVs for 2027",
+          "link": "https://www.thestreet.com/automotive/2027-cars-and-suvs-discontinued?.tsrc=rss",
+          "date": "2026-12-03T02:47:00.000Z"
+        },
+        {
+          "title": "Elon Musk makes staggering prediction AI investors should hear",
+          "link": "https://www.thestreet.com/investing/stocks/elon-musk-ai-superintelligence-prediction-tesla-spacex?.tsrc=rss",
+          "date": "2026-12-03T02:17:00.000Z"
+        },
+        {
+          "title": "SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
+          "link": "https://www.fool.com/investing/2026/12/02/spacex-and-tesla-could-announce-a-merger-soon-here-s-what-i-m-doing-with-spacex-stock/?.tsrc=rss",
+          "date": "2026-12-02T23:06:01.000Z"
+        },
+        {
+          "title": "INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help",
+          "link": "https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help?.tsrc=rss",
+          "date": "2026-12-02T22:13:51.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 350.95,
+      "chg1d": -0.07,
+      "chg5d": -0.88,
+      "chg1m": 3.73,
+      "rsi": 52.1,
+      "macdHist": -0.387,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+          "link": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html?.tsrc=rss",
+          "date": "2026-12-02T19:29:22.000Z"
+        },
+        {
+          "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+          "link": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss",
+          "date": "2026-12-03T03:20:02.000Z"
+        },
+        {
+          "title": "What Is Apple (AAPL) Planning With AI Chatbots For Hardware Shopping?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-planning-ai-chatbots-002201200.html?.tsrc=rss",
+          "date": "2026-12-03T00:22:01.000Z"
+        },
+        {
+          "title": "Bill Ackman Says Following Buffett’s Tech Rule Cost Him Returns. What Investors Should Learn From It",
+          "link": "https://247wallst.com/investing/2026/12/02/bill-ackman-says-following-buffetts-tech-rule-cost-him-returns-what-investors-should-learn-from-it/?.tsrc=rss",
+          "date": "2026-12-02T22:07:46.000Z"
+        },
+        {
+          "title": "Tim Cook on Warren Buffett: “He Believed in Apple When Others Didn’t”",
+          "link": "https://247wallst.com/investing/2026/12/02/tim-cook-on-warren-buffett-he-believed-in-apple-when-others-didnt/?.tsrc=rss",
+          "date": "2026-12-02T20:22:33.000Z"
+        },
+        {
+          "title": "A look back on Warren Buffett's history of tech investing",
+          "link": "https://finance.yahoo.com/video/a-look-back-on-warren-buffetts-history-of-tech-investing-221143828.html?.tsrc=rss",
+          "date": "2026-12-02T22:11:43.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 476.54,
+      "chg1d": 0.23,
+      "chg5d": -3.95,
+      "chg1m": -6.03,
+      "rsi": 34.9,
+      "macdHist": -3.688,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+          "link": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
+          "date": "2026-12-02T22:16:27.000Z"
+        },
+        {
+          "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+          "link": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html?.tsrc=rss",
+          "date": "2026-12-02T22:00:11.000Z"
+        },
+        {
+          "title": "Microsoft AI CEO Pushes Back on Overbuild Fears: “Things Are Just Getting Started”",
+          "link": "https://www.tikr.com/blog/microsoft-ai-overbuild-fears-suleyman-azure-growth?ref=yahoofinance&tlnk=yf-261203-m862w9m4&.tsrc=rss",
+          "date": "2026-12-03T05:13:51.000Z"
+        },
+        {
+          "title": "Microsoft AI Partnership Might Change The Case For Investing In V2X (VVX)",
+          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-partnership-might-change-043140095.html?.tsrc=rss",
+          "date": "2026-12-03T04:31:40.000Z"
+        },
+        {
+          "title": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet",
+          "link": "https://finance.yahoo.com/m/eb0f7552-f421-3145-8ad4-cceb4adc4fa9/snowflake-stock-surges-after.html?.tsrc=rss",
+          "date": "2026-12-02T22:54:00.000Z"
+        },
+        {
+          "title": "neuRealities Appoints Derrick Connell Chairman of Its Strategic Advisory Board, Adds Omar Ishrak, Dr. Richard S. Isaacs, and Dr. Ainsley MacLean",
+          "link": "https://finance.yahoo.com/healthcare/articles/neurealities-appoints-derrick-connell-chairman-222600065.html?.tsrc=rss",
+          "date": "2026-12-02T22:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 291.63,
+      "chg1d": -2.78,
+      "chg5d": 4.51,
+      "chg1m": 4.53,
+      "rsi": 49,
+      "macdHist": 3.625,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "News of the day: Telus sells health unit, TD’s new AI chief, Seaspan buys Ontario Shipyards, CEO succession planning, Scotiabank beats expectations and more",
+          "link": "https://financialpost.com/news/news-of-the-day-telus-selling-health-unit-tds-new-ai-chief-seaspan-buys-ontario-shipyards-ceo-succession-planning-scotiabank-beats-expectations-and-more/?.tsrc=rss",
+          "date": "2026-12-02T22:22:32.000Z"
+        },
+        {
+          "title": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
+          "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
+          "date": "2026-12-03T05:14:50.000Z"
+        },
+        {
+          "title": "Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-looks-reasonable-043158678.html?.tsrc=rss",
+          "date": "2026-12-03T04:31:58.000Z"
+        },
+        {
+          "title": "Google gives American parents 3 new ways to manage screen time",
+          "link": "https://www.thestreet.com/investing/google-parents-ask-family-link-gemini-ai-assistant-to-manage-childrens-screen-time?.tsrc=rss",
+          "date": "2026-12-03T03:47:00.000Z"
+        },
+        {
+          "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+          "link": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss",
+          "date": "2026-12-03T03:20:02.000Z"
+        },
+        {
+          "title": "Jeff Bezos Stock Portfolio: 5 Best Stock Picks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-stock-portfolio-5-005520644.html?.tsrc=rss",
+          "date": "2026-12-03T00:55:20.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
