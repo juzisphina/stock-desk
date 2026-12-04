@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:01:44.857Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 150.57,
+      "chg1d": -0.76,
+      "chg5d": 0.85,
+      "chg1m": -27.15,
+      "rsi": 39.2,
+      "macdHist": 1.738,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "‘Maybe We’d Like to See These Guys Broken Up’: Elizabeth Warren Targets Nvidia as Polymarket Bettors Have Eyes on Jensen Huang",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63861388/elizabeth-warren-jensen-huang-nvidia-polymarket-prediction-market?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "date": "2026-12-04T04:44:53.000Z"
+        },
+        {
+          "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+          "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+          "date": "2026-12-04T04:08:35.000Z"
+        },
+        {
+          "title": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
+          "link": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-033006490.html?.tsrc=rss",
+          "date": "2026-12-04T03:30:06.000Z"
+        },
+        {
+          "title": "Most Asian stocks build on gains, bitcoin extends losses after rout",
+          "link": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
+          "date": "2026-12-04T02:48:09.000Z"
+        },
+        {
+          "title": "Elizabeth Warren won't tell Bitcoin investors not to worry",
+          "link": "https://www.thestreet.com/crypto/policy/elizabeth-warren-wont-tell-bitcoin-investors-not-to-worry?.tsrc=rss",
+          "date": "2026-12-04T02:30:00.000Z"
+        },
+        {
+          "title": "Jensen Huang Told Lawmakers He Did Not Love Alleged Chinese Spy Alice Huang: ‘I’ve Told My Wife Everything’",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-told-lawmakers-did-015845588.html?.tsrc=rss",
+          "date": "2026-12-04T01:58:45.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 424.76,
+      "chg1d": 0.04,
+      "chg5d": 11.74,
+      "chg1m": 6.59,
+      "rsi": 62.7,
+      "macdHist": 5.15,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
+          "link": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html?.tsrc=rss",
+          "date": "2026-12-03T23:02:21.000Z"
+        },
+        {
+          "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+          "link": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html?.tsrc=rss",
+          "date": "2026-12-03T22:58:48.000Z"
+        },
+        {
+          "title": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
+          "link": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html?.tsrc=rss",
+          "date": "2026-12-03T22:11:17.000Z"
+        },
+        {
+          "title": "SpaceX is at the center of Wall Street's wildest deal talk",
+          "link": "https://www.thestreet.com/investing/stocks/spacex-is-at-the-center-of-wall-streets-wildest-deal-talk?.tsrc=rss",
+          "date": "2026-12-04T04:33:00.000Z"
+        },
+        {
+          "title": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63861194/elon-musk-cybercab-marques-brownlee-deliveries-head-shaving-bet?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "date": "2026-12-04T03:30:55.000Z"
+        },
+        {
+          "title": "Tesla Explores Possible SpaceX Combination as Cybercab Takes Center Stage",
+          "link": "https://www.marketbeat.com/instant-alerts/event-tesla-explores-possible-spacex-combination-as-cybercab-takes-center-stage-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "date": "2026-12-04T03:12:15.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 346.85,
+      "chg1d": -1.17,
+      "chg5d": -2.46,
+      "chg1m": 4.5,
+      "rsi": 47.8,
+      "macdHist": -0.788,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+          "link": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
+          "date": "2026-12-03T21:58:56.000Z"
+        },
+        {
+          "title": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-one-most-213149137.html?.tsrc=rss",
+          "date": "2026-12-03T21:31:49.000Z"
+        },
+        {
+          "title": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
+          "link": "https://247wallst.com/investing/etf/2026/12/03/one-invesco-etf-reads-the-economy-first-and-picks-stocks-second-omfl-switches-playbooks-across-four-phases-of-the-cycle/?.tsrc=rss",
+          "date": "2026-12-04T01:03:54.000Z"
+        },
+        {
+          "title": "The Best Dividend Stocks To Buy Now",
+          "link": "https://247wallst.com/videos/the-best-dividend-stocks-to-buy-now/?.tsrc=rss",
+          "date": "2026-12-03T21:20:25.000Z"
+        },
+        {
+          "title": "Mark Cuban Once Picked Up Warren Buffett’s Dairy Queen Tab: ‘Nothing Was Better Than Eating Ice Cream and Talking About Everything’",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-once-picked-warren-193005843.html?.tsrc=rss",
+          "date": "2026-12-03T19:30:05.000Z"
+        },
+        {
+          "title": "Stocks Recover from Bitcoin Selloff as Cybersecurity Stocks and Chipmakers Rally",
+          "link": "https://www.barchart.com/story/news/9129254/stocks-recover-from-bitcoin-selloff-as-cybersecurity-stocks-and-chipmakers-rally?.tsrc=rss",
+          "date": "2026-12-03T21:37:42.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 467.11,
+      "chg1d": -1.98,
+      "chg5d": -4.66,
+      "chg1m": -10.34,
+      "rsi": 31.8,
+      "macdHist": -3.953,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
+          "date": "2026-12-04T02:39:11.000Z"
+        },
+        {
+          "title": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
+          "link": "https://finance.yahoo.com/technology/articles/sendtech-launches-three-free-email-231200769.html?.tsrc=rss",
+          "date": "2026-12-03T23:12:00.000Z"
+        },
+        {
+          "title": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
+          "link": "https://www.tikr.com/blog/microsoft-just-dropped-10-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261203-9r3cv8p9&.tsrc=rss",
+          "date": "2026-12-03T22:57:50.000Z"
+        },
+        {
+          "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+          "link": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
+          "date": "2026-12-03T21:58:56.000Z"
+        },
+        {
+          "title": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-sinks-market-214503735.html?.tsrc=rss",
+          "date": "2026-12-03T21:45:03.000Z"
+        },
+        {
+          "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
+          "link": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q&.tsrc=rss",
+          "date": "2026-12-03T20:35:40.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 291.71,
+      "chg1d": 0.03,
+      "chg5d": 6.81,
+      "chg1m": 4.17,
+      "rsi": 49,
+      "macdHist": 3.627,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+          "link": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/?.tsrc=rss",
+          "date": "2026-12-04T04:31:20.000Z"
+        },
+        {
+          "title": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A ‘Real Moment For IBM’",
+          "link": "https://stocktwits.com/news-articles/markets/equity/ibm-shares-rip-as-tech-giants-back-post-quantum-security-acceleration-analyst-calls-it-a-real-moment-for-ibm/cN541CbR9AC?.tsrc=rss",
+          "date": "2026-12-04T03:21:21.000Z"
+        },
+        {
+          "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
+          "date": "2026-12-04T02:39:11.000Z"
+        },
+        {
+          "title": "Google Is Planning Its Next Big Move for Search in 2027: A Personal AI Agent That Knows You and Acts on Your Behalf: Report",
+          "link": "https://finance.yahoo.com/technology/ai/articles/google-planning-next-big-move-023006473.html?.tsrc=rss",
+          "date": "2026-12-04T02:30:06.000Z"
+        },
+        {
+          "title": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
+          "link": "https://stocktwits.com/news-articles/markets/equity/gold-silver-prices-rebound-amid-bitcoin-crash-peter-schiff-says-markets-are-finally-acting-rationally-again/cN5407lR9AH?.tsrc=rss",
+          "date": "2026-12-04T02:16:14.000Z"
+        },
+        {
+          "title": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
+          "link": "https://www.fool.com/investing/2026/12/03/the-nsa-just-issued-the-most-dire-warning-of-this-year-2-cybersecurity-stocks-poised-to-profit-from-the-panic/?.tsrc=rss",
+          "date": "2026-12-04T02:06:12.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
