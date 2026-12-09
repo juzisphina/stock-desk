@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:20:31.841Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 129.86,
+      "chg1d": -0.77,
+      "chg5d": -17.11,
+      "chg1m": -30.42,
+      "rsi": 31.5,
+      "macdHist": -0.158,
+      "macdTrend": "死亡交叉",
+      "news": [
+        {
+          "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html?.tsrc=rss",
+          "date": "2026-12-09T04:25:59.000Z"
+        },
+        {
+          "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+          "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
+          "date": "2026-12-09T04:21:08.000Z"
+        },
+        {
+          "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+          "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+          "date": "2026-12-09T04:05:55.000Z"
+        },
+        {
+          "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va?.tsrc=rss",
+          "date": "2026-12-09T03:52:53.000Z"
+        },
+        {
+          "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html?.tsrc=rss",
+          "date": "2026-12-09T03:25:45.000Z"
+        },
+        {
+          "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss",
+          "date": "2026-12-09T01:35:10.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 364.7,
+      "chg1d": -0.93,
+      "chg5d": -14.08,
+      "chg1m": 1.81,
+      "rsi": 42.2,
+      "macdHist": -2.162,
+      "macdTrend": "死亡交叉",
+      "news": [
+        {
+          "title": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/?.tsrc=rss",
+          "date": "2026-12-09T03:41:02.000Z"
+        },
+        {
+          "title": "SpaceX CFO Sees A Future With Tesla Even Without A ‘Marriage’ — One Investor Says 30% Premium Is Still Possible",
+          "link": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP?.tsrc=rss",
+          "date": "2026-12-09T02:13:33.000Z"
+        },
+        {
+          "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss",
+          "date": "2026-12-09T01:35:10.000Z"
+        },
+        {
+          "title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
+          "link": "https://finance.yahoo.com/technology/ai/articles/why-buy-tesla-tsla-heading-002054328.html?.tsrc=rss",
+          "date": "2026-12-09T00:20:54.000Z"
+        },
+        {
+          "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-mega-235444239.html?.tsrc=rss",
+          "date": "2026-12-08T23:54:44.000Z"
+        },
+        {
+          "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
+          "link": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/?.tsrc=rss",
+          "date": "2026-12-08T22:51:45.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 354.05,
+      "chg1d": 1.31,
+      "chg5d": 0.81,
+      "chg1m": 3.41,
+      "rsi": 55.4,
+      "macdHist": -0.64,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+          "link": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/?.tsrc=rss",
+          "date": "2026-12-09T03:41:02.000Z"
+        },
+        {
+          "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
+          "link": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss",
+          "date": "2026-12-09T01:25:02.000Z"
+        },
+        {
+          "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+          "link": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
+          "date": "2026-12-09T01:03:13.000Z"
+        },
+        {
+          "title": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html?.tsrc=rss",
+          "date": "2026-12-08T23:19:23.000Z"
+        },
+        {
+          "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
+          "link": "https://finance.yahoo.com/m/462f26e5-0e9c-335c-88a9-d8b26895ca8b/apple-stock-holds-tight-in.html?.tsrc=rss",
+          "date": "2026-12-08T22:12:29.000Z"
+        },
+        {
+          "title": "US stocks advance ahead of Fed decision",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
+          "date": "2026-12-08T21:33:53.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 476.88,
+      "chg1d": 3.99,
+      "chg5d": 0.3,
+      "chg1m": -10.13,
+      "rsi": 42.3,
+      "macdHist": -2.937,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
+          "link": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html?.tsrc=rss",
+          "date": "2026-12-08T22:30:00.000Z"
+        },
+        {
+          "title": "Chance of an AI accident 'is growing,' Microsoft president explains",
+          "link": "https://finance.yahoo.com/video/chance-of-an-ai-accident-is-growing-microsoft-president-explains-214550924.html?.tsrc=rss",
+          "date": "2026-12-08T21:45:50.000Z"
+        },
+        {
+          "title": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html?.tsrc=rss",
+          "date": "2026-12-09T03:14:38.000Z"
+        },
+        {
+          "title": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
+          "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-security-chief-warns-ai-attacks-demand-ai-defenses-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "date": "2026-12-09T02:12:10.000Z"
+        },
+        {
+          "title": "Top 3 AI Stocks With Revenue Growth Up To 21%",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-ai-stocks-revenue-014138525.html?.tsrc=rss",
+          "date": "2026-12-09T01:41:38.000Z"
+        },
+        {
+          "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+          "link": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
+          "date": "2026-12-09T01:03:13.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 284.55,
+      "chg1d": -1.11,
+      "chg5d": -5.14,
+      "chg1m": -0.08,
+      "rsi": 45.2,
+      "macdHist": 2.422,
+      "macdTrend": "多頭減弱",
+      "news": [
+        {
+          "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
+          "link": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html?.tsrc=rss",
+          "date": "2026-12-08T20:00:51.000Z"
+        },
+        {
+          "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+          "link": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/?.tsrc=rss",
+          "date": "2026-12-09T03:41:02.000Z"
+        },
+        {
+          "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+          "link": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html?.tsrc=rss",
+          "date": "2026-12-09T00:22:13.000Z"
+        },
+        {
+          "title": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+          "link": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
+          "date": "2026-12-08T23:12:00.000Z"
+        },
+        {
+          "title": "Gold Gets a Second Look Amid Crypto Jitters",
+          "link": "https://finance.yahoo.com/m/2204836e-7e4a-3ed8-a581-e0162eb9242e/gold-gets-a-second-look-amid.html?.tsrc=rss",
+          "date": "2026-12-08T23:06:00.000Z"
+        },
+        {
+          "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+          "link": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx&.tsrc=rss",
+          "date": "2026-12-08T22:35:26.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
