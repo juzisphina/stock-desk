@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:34:24.826Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 132.82,
+      "chg1d": 2.28,
+      "chg5d": -12.46,
+      "chg1m": -25.66,
+      "rsi": 33.7,
+      "macdHist": -0.116,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
+          "link": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd?.tsrc=rss",
+          "date": "2026-12-10T05:03:00.000Z"
+        },
+        {
+          "title": "AP Top Financial News at 12:18 a.m. EST",
+          "link": "https://finance.yahoo.com/technology/articles/ap-top-financial-news-12-050000933.html?.tsrc=rss",
+          "date": "2026-12-10T05:00:00.000Z"
+        },
+        {
+          "title": "AP Top Extended Financial Headlines at 12:18 a.m. EST",
+          "link": "https://finance.yahoo.com/technology/articles/ap-top-extended-financial-headlines-050000003.html?.tsrc=rss",
+          "date": "2026-12-10T05:00:00.000Z"
+        },
+        {
+          "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
+          "date": "2026-12-10T04:24:57.000Z"
+        },
+        {
+          "title": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-tech-shares-042127472.html?.tsrc=rss",
+          "date": "2026-12-10T04:21:27.000Z"
+        },
+        {
+          "title": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
+          "link": "https://stocktwits.com/news-articles/markets/equity/crwv-iren-nbis-dip-as-nvidia-warns-of-neocloud-funding-risks-says-adverse-market-conditions-could-further-constrain-financing/cN5ZpWwR9DS?.tsrc=rss",
+          "date": "2026-12-10T04:19:58.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 349.02,
+      "chg1d": -4.3,
+      "chg5d": -17.8,
+      "chg1m": -7.68,
+      "rsi": 38.3,
+      "macdHist": -4.722,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+          "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
+          "date": "2026-12-10T05:03:00.000Z"
+        },
+        {
+          "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
+          "link": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
+          "date": "2026-12-10T03:33:00.000Z"
+        },
+        {
+          "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html?.tsrc=rss",
+          "date": "2026-12-10T03:12:36.000Z"
+        },
+        {
+          "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+          "link": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp&.tsrc=rss",
+          "date": "2026-12-10T01:05:39.000Z"
+        },
+        {
+          "title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
+          "link": "https://www.fool.com/investing/2026/12/09/heres-what-5000-in-spacex-and-5000-in-tesla-could-be-worth-by-2035/?.tsrc=rss",
+          "date": "2026-12-10T00:25:01.000Z"
+        },
+        {
+          "title": "Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars)",
+          "link": "https://www.fool.com/investing/2026/12/09/prediction-tesla-stock-will-do-this-2027-hint-not-about-cars-spacex/?.tsrc=rss",
+          "date": "2026-12-09T22:43:01.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 352.27,
+      "chg1d": -0.5,
+      "chg5d": 0.38,
+      "chg1m": 0.45,
+      "rsi": 53.3,
+      "macdHist": -0.506,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html?.tsrc=rss",
+          "date": "2026-12-09T22:49:58.000Z"
+        },
+        {
+          "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
+          "link": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
+          "date": "2026-12-09T19:05:01.000Z"
+        },
+        {
+          "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
+          "date": "2026-12-09T18:17:36.000Z"
+        },
+        {
+          "title": "Apple's iPhone $250M settlement claim deadline is coming up",
+          "link": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/?.tsrc=rss",
+          "date": "2026-12-09T17:01:04.000Z"
+        },
+        {
+          "title": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html?.tsrc=rss",
+          "date": "2026-12-09T22:51:48.000Z"
+        },
+        {
+          "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss",
+          "date": "2026-12-09T22:50:51.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 457.89,
+      "chg1d": -3.98,
+      "chg5d": -3.91,
+      "chg1m": -16.01,
+      "rsi": 36.4,
+      "macdHist": -2.822,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
+          "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "date": "2026-12-10T00:13:39.000Z"
+        },
+        {
+          "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-security-shock-puts-check-221100798.html?.tsrc=rss",
+          "date": "2026-12-09T22:11:00.000Z"
+        },
+        {
+          "title": "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-dips-while-214505207.html?.tsrc=rss",
+          "date": "2026-12-09T21:45:05.000Z"
+        },
+        {
+          "title": "Correction: Power Apps for Manufacturers: Custom Shop-Floor Apps Built Inside Microsoft 365",
+          "link": "https://finance.yahoo.com/technology/articles/correction-power-apps-manufacturers-custom-203000494.html?.tsrc=rss",
+          "date": "2026-12-09T20:30:00.000Z"
+        },
+        {
+          "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
+          "link": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+          "date": "2026-12-09T19:23:08.000Z"
+        },
+        {
+          "title": "Investors are bailing on Marvell, but its CEO isn't",
+          "link": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
+          "date": "2026-12-10T02:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 282.54,
+      "chg1d": -0.71,
+      "chg5d": -3.12,
+      "chg1m": -1.95,
+      "rsi": 44.1,
+      "macdHist": 1.953,
+      "macdTrend": "多頭減弱",
+      "news": [
+        {
+          "title": "Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/strong-fundamentals-shaky-sentiment-navigating-224700522.html?.tsrc=rss",
+          "date": "2026-12-09T22:47:00.000Z"
+        },
+        {
+          "title": "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
+          "link": "https://www.fool.com/investing/2026/12/09/anthropic-is-public-but-its-still-losing-money-this-1-profitable-ai-stock-is-the-safer-way-to-play-2027/?.tsrc=rss",
+          "date": "2026-12-10T04:26:58.000Z"
+        },
+        {
+          "title": "Investors are bailing on Marvell, but its CEO isn't",
+          "link": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
+          "date": "2026-12-10T02:03:00.000Z"
+        },
+        {
+          "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+          "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
+          "date": "2026-12-10T01:26:52.000Z"
+        },
+        {
+          "title": "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
+          "link": "https://www.tikr.com/blog/musk-jealous-he-calls-youtube-the-best-dataset-for-ai-training-thats-alphabets-edge-as-grok-imagine-gains-traction?ref=yahoofinance&tlnk=yf-261209-mgcw8c46&.tsrc=rss",
+          "date": "2026-12-09T23:35:23.000Z"
+        },
+        {
+          "title": "Why Bitcoin Is Gaining Again",
+          "link": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/?.tsrc=rss",
+          "date": "2026-12-09T23:28:02.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
