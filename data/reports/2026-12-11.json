@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:27:35.245Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 125.57,
+      "chg1d": -5.46,
+      "chg5d": -16.6,
+      "chg1m": -25.65,
+      "rsi": 31,
+      "macdHist": -0.412,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Could Planet Labs PBC (PL) Change Its Edge In Satellite Imaging With New AI?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/could-planet-labs-pbc-pl-043052355.html?.tsrc=rss",
+          "date": "2026-12-11T04:30:52.000Z"
+        },
+        {
+          "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+          "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
+          "date": "2026-12-11T04:04:11.000Z"
+        },
+        {
+          "title": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
+          "link": "https://www.tikr.com/blog/techs-forward-earnings-estimates-topped-90-growth-which-we-have-just-never-seen-before-says-schwabs-gordon-can-nvidia-deliver?ref=yahoofinance&tlnk=yf-261210-52mxv39h&.tsrc=rss",
+          "date": "2026-12-11T03:40:11.000Z"
+        },
+        {
+          "title": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-linked-megaspeed-says-chinese-020710192.html?.tsrc=rss",
+          "date": "2026-12-11T02:07:10.000Z"
+        },
+        {
+          "title": "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here’s How",
+          "link": "https://www.tikr.com/blog/99-upside-for-nvidia-cantor-fitzgerald-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261210-pmqmmcfw&.tsrc=rss",
+          "date": "2026-12-11T01:44:55.000Z"
+        },
+        {
+          "title": "Millions of Retirees Will See a $1,570 Trump Bump-Driven Increase to Their Social Security Benefits in 2027",
+          "link": "https://www.fool.com/retirement/2026/12/10/millions-of-retirees-will-see-a-usd1-570-trump-bump-driven-increase-to-their-social-security-benefits-in-2027/?.tsrc=rss",
+          "date": "2026-12-11T01:35:02.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 347.87,
+      "chg1d": -0.33,
+      "chg5d": -18.1,
+      "chg1m": -8.4,
+      "rsi": 38.1,
+      "macdHist": -6.191,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
+          "link": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF?.tsrc=rss",
+          "date": "2026-12-11T04:17:55.000Z"
+        },
+        {
+          "title": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+          "link": "https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/?.tsrc=rss",
+          "date": "2026-12-11T03:21:02.000Z"
+        },
+        {
+          "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
+          "link": "https://www.fool.com/investing/2026/12/10/tesla-stock-dropped-after-the-spacex-merger-was-called-off-it-s-still-overvalued/?.tsrc=rss",
+          "date": "2026-12-11T03:20:02.000Z"
+        },
+        {
+          "title": "What Makes Tesla (TSLA) a Compelling “Trillion Dollar” Company as we Enter 2027?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/makes-tesla-tsla-compelling-trillion-025524881.html?.tsrc=rss",
+          "date": "2026-12-11T02:55:24.000Z"
+        },
+        {
+          "title": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+          "link": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-terafab-samsung-tsmc-chip-talent-gary-black-merger-talks-returning-weeks/cN5FHTVR9US?.tsrc=rss",
+          "date": "2026-12-11T02:47:04.000Z"
+        },
+        {
+          "title": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
+          "link": "https://www.tikr.com/blog/musk-says-tesla-is-worth-1000-times-its-ipo-value-with-the-spacex-deal-dead-heres-what-it-must-earn?ref=yahoofinance&tlnk=yf-261210-5382fxj9&.tsrc=rss",
+          "date": "2026-12-11T01:47:04.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 341.43,
+      "chg1d": -3.08,
+      "chg5d": -1.56,
+      "chg1m": -2.03,
+      "rsi": 42.8,
+      "macdHist": -1.106,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss",
+          "date": "2026-12-11T01:23:50.000Z"
+        },
+        {
+          "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+          "link": "https://www.fool.com/investing/2026/12/10/warren-buffett-s-favorite-tech-stock-was-apple-here-s-what-berkshire-s-usd76-billion-stake-says-heading-into-2027/?.tsrc=rss",
+          "date": "2026-12-11T00:20:02.000Z"
+        },
+        {
+          "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
+          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html?.tsrc=rss",
+          "date": "2026-12-10T20:23:24.000Z"
+        },
+        {
+          "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html?.tsrc=rss",
+          "date": "2026-12-10T19:30:10.000Z"
+        },
+        {
+          "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
+          "link": "https://www.fool.com/investing/2026/12/10/nvidia-and-apple-stocks-wall-street-says-to-buy-1-and-avoid-the-other-for-2027/?.tsrc=rss",
+          "date": "2026-12-10T18:05:02.000Z"
+        },
+        {
+          "title": "$10,000 in Apple Stock vs. $10,000 in Alphabet: Which Could Be Worth More by 2030?",
+          "link": "https://247wallst.com/investing/2026/12/10/10000-in-apple-stock-vs-10000-in-alphabet-which-could-be-worth-more-by-2030/?.tsrc=rss",
+          "date": "2026-12-10T17:17:27.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 441.6,
+      "chg1d": -3.56,
+      "chg5d": -5.46,
+      "chg1m": -17.17,
+      "rsi": 32.2,
+      "macdHist": -3.525,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Tech leads fresh rout across Asian markets as AI fears grow",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
+          "date": "2026-12-11T02:40:52.000Z"
+        },
+        {
+          "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+          "link": "https://finance.yahoo.com/technology/ai/articles/runlayer-nabs-90m-iconiq-satya-222615548.html?.tsrc=rss",
+          "date": "2026-12-10T22:26:15.000Z"
+        },
+        {
+          "title": "MSFT Stock Has the Most at Stake as OpenAI’s Sales Stall. Sam Altman Warned ‘Someone Is Going to Lose a Phenomenal Amount of Money’ on AI.",
+          "link": "https://www.barchart.com/story/news/9234523/msft-stock-has-the-most-at-stake-as-openais-sales-stall-sam-altman-warned-someone-is-going-to-lose-a-phenomenal-amount-of-money-on-ai?.tsrc=rss",
+          "date": "2026-12-10T21:36:55.000Z"
+        },
+        {
+          "title": "I’m 58, Took Microsoft’s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
+          "link": "https://247wallst.com/investing/2026/12/10/im-58-took-microsofts-buyout-and-retire-dec-31-with-400000-of-company-stock-in-my-401k-should-i-roll-it-into-an-ira/?.tsrc=rss",
+          "date": "2026-12-10T20:17:00.000Z"
+        },
+        {
+          "title": "Microsoft Quadrupled Its Anthropic Stake—Now Its Own Cash Cow Is in the Crosshairs",
+          "link": "https://247wallst.com/investing/2026/12/10/microsoft-quadrupled-its-anthropic-stake-now-its-own-cash-cow-is-in-the-crosshairs/?.tsrc=rss",
+          "date": "2026-12-10T17:45:33.000Z"
+        },
+        {
+          "title": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
+          "link": "https://www.tikr.com/blog/techs-forward-earnings-estimates-topped-90-growth-which-we-have-just-never-seen-before-says-schwabs-gordon-can-nvidia-deliver?ref=yahoofinance&tlnk=yf-261210-52mxv39h&.tsrc=rss",
+          "date": "2026-12-11T03:40:11.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 271.98,
+      "chg1d": -3.74,
+      "chg5d": -6.76,
+      "chg1m": -5.36,
+      "rsi": 38.5,
+      "macdHist": 0.944,
+      "macdTrend": "多頭減弱",
+      "news": [
+        {
+          "title": "Alphabet (GOOGL) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-falls-more-steeply-214505415.html?.tsrc=rss",
+          "date": "2026-12-10T21:45:05.000Z"
+        },
+        {
+          "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss",
+          "date": "2026-12-11T02:45:57.000Z"
+        },
+        {
+          "title": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
+          "link": "https://www.thestreet.com/investing/fund-manager-picks-5-stocks-for-2027-and-nvidia-isnt-one-of-them?.tsrc=rss",
+          "date": "2026-12-11T01:24:29.000Z"
+        },
+        {
+          "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss",
+          "date": "2026-12-11T01:23:50.000Z"
+        },
+        {
+          "title": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
+          "link": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w&.tsrc=rss",
+          "date": "2026-12-10T22:53:24.000Z"
+        },
+        {
+          "title": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-dips-more-214505524.html?.tsrc=rss",
+          "date": "2026-12-10T21:45:05.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
