@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T05:37:30.942Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 127.53,
+      "chg1d": 1.56,
+      "chg5d": -8.13,
+      "chg1m": -26.59,
+      "rsi": 32.6,
+      "macdHist": -0.316,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Ranking the \"Magnificent Seven\" by Upside Into 2027: Here's Where Nvidia Lands",
+          "link": "https://www.fool.com/investing/2026/12/14/ranking-the-magnificent-seven-by-upside-into-2027-here-s-where-nvidia-lands/?.tsrc=rss",
+          "date": "2026-12-14T05:25:01.000Z"
+        },
+        {
+          "title": "‘Big Short’ Investor Steve Eisman Doubts DOJ Will Investigate Jensen Huang — But Says Too Soon To Call Bottom In NVDA Stock",
+          "link": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-doj-jensen-huang-too-soon-bottom-nvda-stock/cN5vSKER9CQ?.tsrc=rss",
+          "date": "2026-12-14T04:38:28.000Z"
+        },
+        {
+          "title": "No AI Disruption: This Moat Stock Is Up 23% During the Nasdaq Correction",
+          "link": "https://www.fool.com/investing/2026/12/13/no-ai-disruption-this-moat-stock-is-up-23-during-the-nasdaq-correction/?.tsrc=rss",
+          "date": "2026-12-14T04:33:01.000Z"
+        },
+        {
+          "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
+          "link": "https://www.fool.com/investing/2026/12/13/amazon-just-reiterated-its-plan-to-deploy-2-million-more-nvidia-gpus-here-s-what-i-think-of-nvidia-stock-now/?.tsrc=rss",
+          "date": "2026-12-14T04:33:01.000Z"
+        },
+        {
+          "title": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
+          "link": "https://www.tikr.com/blog/coreweave-iren-and-nebius-slump-after-nvidia-flags-neocloud-funding-delays-time-to-buy?ref=yahoofinance&tlnk=yf-261213-chm4fj3p&.tsrc=rss",
+          "date": "2026-12-14T04:15:14.000Z"
+        },
+        {
+          "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss",
+          "date": "2026-12-14T03:24:56.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 349.17,
+      "chg1d": 0.37,
+      "chg5d": -14.97,
+      "chg1m": -10.66,
+      "rsi": 38.6,
+      "macdHist": -6.729,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Elon Musk Agrees ‘Universal Epic Income’ Means Everyone Lives Better Than John D. Rockefeller as the Cost of a Great Life Drops Close to Zero",
+          "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-agrees-universal-epic-023005691.html?.tsrc=rss",
+          "date": "2026-12-14T02:30:05.000Z"
+        },
+        {
+          "title": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+          "link": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/?.tsrc=rss",
+          "date": "2026-12-14T02:20:02.000Z"
+        },
+        {
+          "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+          "link": "https://stocktwits.com/news-articles/markets/equity/tsla-gme-nvda-avgo-lulu-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5vhWcR9C2?.tsrc=rss",
+          "date": "2026-12-14T02:04:48.000Z"
+        },
+        {
+          "title": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
+          "date": "2026-12-14T00:36:43.000Z"
+        },
+        {
+          "title": "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
+          "link": "https://www.fool.com/investing/2026/12/13/3-bold-predictions-for-tesla-and-spacex-in-2027-including-whether-they-finally-merge/?.tsrc=rss",
+          "date": "2026-12-13T22:20:02.000Z"
+        },
+        {
+          "title": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
+          "link": "https://247wallst.com/investing/2026/12/13/teslas-semiconductor-ambitions-could-undermine-samsungs-16-5-billion-chip-deal/?.tsrc=rss",
+          "date": "2026-12-13T22:10:59.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 338.65,
+      "chg1d": -0.81,
+      "chg5d": -2.09,
+      "chg1m": -4.77,
+      "rsi": 40.6,
+      "macdHist": -1.618,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up",
+          "link": "https://stocktwits.com/news-articles/markets/equity/this-technology-stock-has-been-a-big-winner-in-2026-even-as-the-sector-struggles-to-keep-up/cN5vSdQR9Cf?.tsrc=rss",
+          "date": "2026-12-14T04:25:37.000Z"
+        },
+        {
+          "title": "Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
+          "link": "https://www.fool.com/coverage/charts/2026/12/13/apple-vs-intel-here-s-what-revenue-trends-tell-investors-about-these-tech-giants/?.tsrc=rss",
+          "date": "2026-12-14T02:06:30.000Z"
+        },
+        {
+          "title": "Nvidia Is “More Important to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up",
+          "link": "https://www.tikr.com/blog/nvidia-is-more-important-to-the-market-now-than-apple-thats-a-big-problem-as-investigations-ramp-up?ref=yahoofinance&tlnk=yf-261213-j8gjwhxq&.tsrc=rss",
+          "date": "2026-12-14T01:50:54.000Z"
+        },
+        {
+          "title": "Why Wall Street Sees Just 1.3% Upside in Apple's Largest-Ever Product Cycle",
+          "link": "https://beincrypto.com/apple-stock-2027-product-cycle-upside/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "date": "2026-12-13T23:00:00.000Z"
+        },
+        {
+          "title": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
+          "link": "https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
+          "date": "2026-12-13T17:47:00.000Z"
+        },
+        {
+          "title": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
+          "link": "https://www.fool.com/investing/2026/12/13/prediction-alphabet-will-pass-apple-as-the-worlds-most-valuable-company-by-this-date/?.tsrc=rss",
+          "date": "2026-12-13T14:26:02.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 439.91,
+      "chg1d": -0.38,
+      "chg5d": -2.24,
+      "chg1m": -15.59,
+      "rsi": 31.8,
+      "macdHist": -3.764,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "IndiGo cancels flights citing global Microsoft outage, shares down",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/indigo-cancels-flights-citing-global-052039154.html?.tsrc=rss",
+          "date": "2026-12-14T05:20:39.000Z"
+        },
+        {
+          "title": "FPT and GitHub Launch Center of Excellence to Scale AI-Powered Software Development",
+          "link": "https://finance.yahoo.com/technology/ai/articles/fpt-github-launch-center-excellence-040000541.html?.tsrc=rss",
+          "date": "2026-12-14T04:00:00.000Z"
+        },
+        {
+          "title": "Story of the MOST important startup in the world.",
+          "link": "https://myfirstmillion.videonest.co/videos/1787282/story-of-the-most-important-startup-in-the-world-6Ic0WWQ_r6?.tsrc=rss",
+          "date": "2026-12-13T23:34:11.000Z"
+        },
+        {
+          "title": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record",
+          "link": "https://247wallst.com/investing/2026/12/13/steve-ballmer-borrowed-to-buy-46-million-of-microsoft-stock-at-33-after-a-27-fall-in-1989-those-shares-would-be-worth-about-60-billion-today-and-microsoft-just-fell-21-from-its-record/?.tsrc=rss",
+          "date": "2026-12-13T22:23:00.000Z"
+        },
+        {
+          "title": "If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy",
+          "link": "https://www.fool.com/investing/2026/12/13/if-a-crash-hits-in-2027-these-2-ai-stocks-are-the-first-i-d-buy/?.tsrc=rss",
+          "date": "2026-12-13T20:23:02.000Z"
+        },
+        {
+          "title": "Nscale’s Pause Shows “the Era of Cheap Money Is Over,” Says Steve Eisman. Microsoft’s Nscale Deals Look Shakier",
+          "link": "https://www.tikr.com/blog/nscales-pause-shows-the-era-of-cheap-money-is-over-says-steve-eisman-microsofts-nscale-deals-look-shakier?ref=yahoofinance&tlnk=yf-261213-f39v9294&.tsrc=rss",
+          "date": "2026-12-13T18:36:29.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 268.85,
+      "chg1d": -1.15,
+      "chg5d": -5.8,
+      "chg1m": -8.38,
+      "rsi": 37.1,
+      "macdHist": 0.121,
+      "macdTrend": "多頭減弱",
+      "news": [
+        {
+          "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
+          "date": "2026-12-14T03:02:21.000Z"
+        },
+        {
+          "title": "Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss",
+          "date": "2026-12-14T01:08:22.000Z"
+        },
+        {
+          "title": "Australia Cyberassault Escalates With Origin Hack and More Leaks",
+          "link": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html?.tsrc=rss",
+          "date": "2026-12-13T23:23:24.000Z"
+        },
+        {
+          "title": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
+          "link": "https://www.tikr.com/blog/terawulf-wins-from-nscales-anthropic-pause-its-19-billion-lease-has-a-backstop?ref=yahoofinance&tlnk=yf-261213-q2mq7pwc&.tsrc=rss",
+          "date": "2026-12-13T22:20:31.000Z"
+        },
+        {
+          "title": "Can Sergey Brin's Ex-Wife Get $33.5M for Their Malibu Home? Median Prices There Just Fell Nearly 30%",
+          "link": "https://finance.yahoo.com/real-estate/articles/sergey-brins-ex-wife-33-210007744.html?.tsrc=rss",
+          "date": "2026-12-13T21:00:07.000Z"
+        },
+        {
+          "title": "Opinion: Alphabet Will “Do a Much Better Job to Monetize,” per Michael Nathanson. Meta Holders, Take Note",
+          "link": "https://www.tikr.com/blog/opinion-alphabet-will-do-a-much-better-job-to-monetize-per-michael-nathanson-meta-holders-take-note?ref=yahoofinance&tlnk=yf-261213-x2j9gqqr&.tsrc=rss",
+          "date": "2026-12-13T17:52:45.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
