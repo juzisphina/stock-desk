@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T05:30:58.118Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 123.62,
+      "chg1d": -3.07,
+      "chg5d": -5.54,
+      "chg1m": -25.62,
+      "rsi": 31.1,
+      "macdHist": -0.354,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead)",
+          "link": "https://www.fool.com/investing/2026/12/14/prediction-nvidia-stock-could-go-parabolic-in-2027-but-it-has-nothing-to-do-with-artificial-intelligence-ai-hint-watch-this-other-metric-instead/?.tsrc=rss",
+          "date": "2026-12-15T04:20:02.000Z"
+        },
+        {
+          "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+          "link": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss",
+          "date": "2026-12-15T03:26:11.000Z"
+        },
+        {
+          "title": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-trims-nvda-stock-for-second-week-doubles-down-on-this-gene-editing-company/cN5UF8lRaG4?.tsrc=rss",
+          "date": "2026-12-15T03:25:04.000Z"
+        },
+        {
+          "title": "‘Bank of Nvidia’ is closed and top analysts are finally noticing",
+          "link": "https://www.thestreet.com/investing/stocks/bank-of-nvidia-is-closed-and-top-analysts-are-finally-noticing?.tsrc=rss",
+          "date": "2026-12-15T03:17:00.000Z"
+        },
+        {
+          "title": "3 Stocks Retail Investors Are Watching for AI Data Center Power Demand",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-retail-investors-watching-031410817.html?.tsrc=rss",
+          "date": "2026-12-15T03:14:10.000Z"
+        },
+        {
+          "title": "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.",
+          "link": "https://www.fool.com/investing/2026/12/14/democrats-will-soon-reclaim-control-of-congress-while-president-donald-trump-holds-veto-power-history-says-this-is-how-the-s-and-p-500-will-perform-in-this-scenario/?.tsrc=rss",
+          "date": "2026-12-15T01:50:02.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 362.57,
+      "chg1d": 3.84,
+      "chg5d": -1.51,
+      "chg1m": -8.78,
+      "rsi": 44,
+      "macdHist": -5.869,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges",
+          "link": "https://finance.yahoo.com/economy/policy/articles/things-review-texas-democrats-reportedly-040504038.html?.tsrc=rss",
+          "date": "2026-12-15T04:05:04.000Z"
+        },
+        {
+          "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+          "link": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss",
+          "date": "2026-12-15T03:26:11.000Z"
+        },
+        {
+          "title": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fsd-subscription-expansion-altering-investment-001237964.html?.tsrc=rss",
+          "date": "2026-12-15T00:12:37.000Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?.tsrc=rss",
+          "date": "2026-12-14T22:14:23.000Z"
+        },
+        {
+          "title": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
+          "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-frames-robotaxi-use-as-cheaper-alternative-to-vehicle-ownership-even-as-tesla-eyes-selling-its-cybercabs/cN5wIM1R96x?.tsrc=rss",
+          "date": "2026-12-14T21:04:42.000Z"
+        },
+        {
+          "title": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices",
+          "link": "https://finance.yahoo.com/m/7fc0681f-5f91-3a69-a2ae-525a7c3fb35d/tesla-hikes-prices-of-model.html?.tsrc=rss",
+          "date": "2026-12-14T21:02:23.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 332.67,
+      "chg1d": -1.77,
+      "chg5d": -4.8,
+      "chg1m": -6.26,
+      "rsi": 36.3,
+      "macdHist": -2.247,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake'",
+          "link": "https://finance.yahoo.com/markets/stocks/article/apple-ceo-john-ternus-calls-ai-profoundly-important-but-wont-ship-technology-for-technologys-sake-171743414.html?.tsrc=rss",
+          "date": "2026-12-14T17:17:43.000Z"
+        },
+        {
+          "title": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+          "link": "https://247wallst.com/investing/etf/2026/12/14/500000-put-into-qyld-in-2014-has-paid-out-583357-in-monthly-checks-the-shares-have-lost-a-third-of-their-value/?.tsrc=rss",
+          "date": "2026-12-15T01:33:31.000Z"
+        },
+        {
+          "title": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss",
+          "date": "2026-12-14T22:44:53.000Z"
+        },
+        {
+          "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205456517.html?.tsrc=rss",
+          "date": "2026-12-14T20:54:56.000Z"
+        },
+        {
+          "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+          "link": "https://finance.yahoo.com/technology/ai/articles/apple-delays-controversial-watch-ai-185609251.html?.tsrc=rss",
+          "date": "2026-12-14T18:56:09.000Z"
+        },
+        {
+          "title": "Apple Inks First Offshore Wind Deal, Trailing Microsoft, Alphabet and Amazon",
+          "link": "https://finance.yahoo.com/m/cc424f68-8f6f-3c9b-a77c-63f1a7322243/apple-inks-first-offshore.html?.tsrc=rss",
+          "date": "2026-12-14T18:46:15.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 428.19,
+      "chg1d": -2.66,
+      "chg5d": -6.62,
+      "chg1m": -18.13,
+      "rsi": 29.1,
+      "macdHist": -4.332,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.",
+          "link": "https://www.fool.com/investing/2026/12/14/microsoft-stock-just-fell-20-from-its-record-high-for-the-15th-time-since-1986-history-says-what-came-next/?.tsrc=rss",
+          "date": "2026-12-15T05:07:02.000Z"
+        },
+        {
+          "title": "Satya Nadella's Microsoft outage hit 51,000 IndiGo flyers",
+          "link": "https://www.thestreet.com/travel/satya-nadellas-microsoft-outage-hit-51000-indigo-flyers?.tsrc=rss",
+          "date": "2026-12-15T05:03:00.000Z"
+        },
+        {
+          "title": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+          "link": "https://247wallst.com/investing/etf/2026/12/14/500000-put-into-qyld-in-2014-has-paid-out-583357-in-monthly-checks-the-shares-have-lost-a-third-of-their-value/?.tsrc=rss",
+          "date": "2026-12-15T01:33:31.000Z"
+        },
+        {
+          "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+          "link": "https://finance.yahoo.com/technology/articles/oracle-said-immediately-sold-microsoft-010642371.html?.tsrc=rss",
+          "date": "2026-12-15T01:06:42.000Z"
+        },
+        {
+          "title": "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
+          "link": "https://finance.yahoo.com/technology/articles/microsoft-msft-said-internal-glitch-001306188.html?.tsrc=rss",
+          "date": "2026-12-15T00:13:06.000Z"
+        },
+        {
+          "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+          "link": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss",
+          "date": "2026-12-15T00:07:28.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 266.59,
+      "chg1d": -0.84,
+      "chg5d": -7.35,
+      "chg1m": -10.75,
+      "rsi": 36,
+      "macdHist": -0.487,
+      "macdTrend": "死亡交叉",
+      "news": [
+        {
+          "title": "Magnite Sees Flat DV+ in 2027, With Google Remedies and OpenAI as Potential Upside",
+          "link": "https://www.marketbeat.com/instant-alerts/event-magnite-sees-flat-dv-in-2027-with-google-remedies-and-openai-as-potential-upside-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "date": "2026-12-15T05:12:18.000Z"
+        },
+        {
+          "title": "Australia Hit by Wave of Cyberattacks",
+          "link": "https://finance.yahoo.com/video/australia-hit-wave-cyberattacks-035800321.html?.tsrc=rss",
+          "date": "2026-12-15T03:58:00.000Z"
+        },
+        {
+          "title": "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
+          "link": "https://finance.yahoo.com/technology/ai/articles/google-meta-still-oracle-gpus-030505017.html?.tsrc=rss",
+          "date": "2026-12-15T03:05:05.000Z"
+        },
+        {
+          "title": "Wall Street makes bold call on Anthropic stock after 46% rally",
+          "link": "https://www.thestreet.com/investing/wall-street-bullish-on-anthropic-stock-after-46-percent-rally?.tsrc=rss",
+          "date": "2026-12-15T02:17:00.000Z"
+        },
+        {
+          "title": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+          "link": "https://finance.yahoo.com/technology/ai/articles/5-best-quantum-computing-post-014636622.html?.tsrc=rss",
+          "date": "2026-12-15T01:46:36.000Z"
+        },
+        {
+          "title": "5 Best Blue Chip Stocks to Buy for Next 5 Years",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-blue-chip-stocks-011711414.html?.tsrc=rss",
+          "date": "2026-12-15T01:17:11.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
