@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T04:36:47.043Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 123.62,
+      "chg1d": -3.07,
+      "chg5d": -5.54,
+      "chg1m": -25.62,
+      "rsi": 31.1,
+      "macdHist": -0.354,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
+          "link": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss",
+          "date": "2026-12-16T04:21:26.000Z"
+        },
+        {
+          "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html?.tsrc=rss",
+          "date": "2026-12-16T04:03:12.000Z"
+        },
+        {
+          "title": "Michael Burry Says 2027 Bear Market Warning ‘Sounds Familiarish’ — Jim Cramer Shares 3 Rules To Survive The Rout",
+          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-2027-bear-market-warning-familiarish-jim-cramer-3-rules-survive-rout/cN56MA3RaRE?.tsrc=rss",
+          "date": "2026-12-16T02:45:41.000Z"
+        },
+        {
+          "title": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/good-buy-signal-ross-gerber-024211940.html?.tsrc=rss",
+          "date": "2026-12-16T02:42:11.000Z"
+        },
+        {
+          "title": "Asian stocks extend selling as traders eye more rate hikes",
+          "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
+          "date": "2026-12-16T02:37:57.000Z"
+        },
+        {
+          "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
+          "link": "https://www.fool.com/investing/2026/12/15/prediction-nvidia-stock-will-recover-its-october-record-high-by-june-2028/?.tsrc=rss",
+          "date": "2026-12-16T02:20:02.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 362.57,
+      "chg1d": 3.84,
+      "chg5d": -1.51,
+      "chg1m": -8.78,
+      "rsi": 44,
+      "macdHist": -5.87,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+          "link": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/?.tsrc=rss",
+          "date": "2026-12-16T01:11:02.000Z"
+        },
+        {
+          "title": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
+          "link": "https://www.tikr.com/blog/musk-tesla-maintenance-costs-are-already-much-lower-that-makes-cybercabs-cost-per-mile-math-easier?ref=yahoofinance&tlnk=yf-261215-25r3hr8g&.tsrc=rss",
+          "date": "2026-12-15T22:39:11.000Z"
+        },
+        {
+          "title": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gains-market-dips-214504766.html?.tsrc=rss",
+          "date": "2026-12-15T21:45:04.000Z"
+        },
+        {
+          "title": "Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
+          "link": "https://www.tikr.com/blog/musk-thanks-the-eu-which-voted-overwhelmingly-to-approve-fsd-is-europe-worth-1-billion-a-year-to-tesla?ref=yahoofinance&tlnk=yf-261215-jh27r7h3&.tsrc=rss",
+          "date": "2026-12-15T21:20:45.000Z"
+        },
+        {
+          "title": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
+          "link": "https://www.fool.com/investing/2026/12/15/is-tesla-stock-a-smart-buy-after-its-failed-spacex-merger/?.tsrc=rss",
+          "date": "2026-12-15T21:15:01.000Z"
+        },
+        {
+          "title": "Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software",
+          "link": "https://finance.yahoo.com/m/c4b87f47-b6d4-39f4-a79f-dba935b041bb/tesla-becomes-first-carmaker.html?.tsrc=rss",
+          "date": "2026-12-15T21:01:50.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 332.67,
+      "chg1d": -1.77,
+      "chg5d": -4.8,
+      "chg1m": -6.26,
+      "rsi": 36.3,
+      "macdHist": -2.247,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
+          "link": "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html?.tsrc=rss",
+          "date": "2026-12-15T22:12:15.000Z"
+        },
+        {
+          "title": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
+          "link": "https://finance.yahoo.com/video/why-the-creators-of-apple-ios-shortcuts-left-to-create-openais-skydive-213336900.html?.tsrc=rss",
+          "date": "2026-12-15T21:33:36.000Z"
+        },
+        {
+          "title": "OpenAI's Skydive wows users: Watch the YF demo",
+          "link": "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html?.tsrc=rss",
+          "date": "2026-12-15T21:23:01.000Z"
+        },
+        {
+          "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
+          "link": "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html?.tsrc=rss",
+          "date": "2026-12-16T00:57:41.000Z"
+        },
+        {
+          "title": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+          "link": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
+          "date": "2026-12-15T23:00:00.000Z"
+        },
+        {
+          "title": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
+          "link": "https://www.barchart.com/story/news/9299629/why-apple-stock-is-set-to-deliver-solid-gains-in-2027?.tsrc=rss",
+          "date": "2026-12-15T22:05:24.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 428.19,
+      "chg1d": -2.66,
+      "chg5d": -6.62,
+      "chg1m": -18.13,
+      "rsi": 29.1,
+      "macdHist": -4.332,
+      "macdTrend": "空頭增強",
+      "news": [
+        {
+          "title": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+          "link": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
+          "date": "2026-12-15T23:00:00.000Z"
+        },
+        {
+          "title": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+          "link": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss",
+          "date": "2026-12-15T22:39:16.000Z"
+        },
+        {
+          "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+          "link": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "date": "2026-12-15T22:30:00.000Z"
+        },
+        {
+          "title": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
+          "link": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931?.tsrc=rss",
+          "date": "2026-12-15T21:53:50.000Z"
+        },
+        {
+          "title": "Microsoft (MSFT) Stock Moves -1.30%: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-moves-1-214502679.html?.tsrc=rss",
+          "date": "2026-12-15T21:45:02.000Z"
+        },
+        {
+          "title": "Microsoft Stock Called Oversold After Service Outages",
+          "link": "https://finance.yahoo.com/m/57501c44-f7b4-3111-b457-0a739dc95267/microsoft-stock-called.html?.tsrc=rss",
+          "date": "2026-12-15T21:18:56.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 266.59,
+      "chg1d": -0.84,
+      "chg5d": -7.35,
+      "chg1m": -10.75,
+      "rsi": 36,
+      "macdHist": -0.487,
+      "macdTrend": "死亡交叉",
+      "news": [
+        {
+          "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
+          "date": "2026-12-16T01:46:39.000Z"
+        },
+        {
+          "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+          "link": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss",
+          "date": "2026-12-16T00:31:54.000Z"
+        },
+        {
+          "title": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html?.tsrc=rss",
+          "date": "2026-12-16T00:16:32.000Z"
+        },
+        {
+          "title": "Kitchen Remodeler in Austin, Together Design & Build, Achieves a Five-Star Google Rating, Reinforcing Its Reputation Among Austin Homeowners",
+          "link": "https://finance.yahoo.com/real-estate/articles/kitchen-remodeler-austin-together-design-235500958.html?.tsrc=rss",
+          "date": "2026-12-15T23:55:00.000Z"
+        },
+        {
+          "title": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+          "link": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
+          "date": "2026-12-15T23:00:00.000Z"
+        },
+        {
+          "title": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+          "link": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss",
+          "date": "2026-12-15T22:50:56.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
