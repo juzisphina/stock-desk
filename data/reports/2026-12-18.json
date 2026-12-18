@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T04:37:59.116Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 137.77,
+      "chg1d": 11.75,
+      "chg5d": 9.72,
+      "chg1m": -11.38,
+      "rsi": 43.8,
+      "macdHist": 1.103,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "Morgan Stanley rethinks Nvidia stock after key filing",
+          "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-rethinks-nvidia-stock-after-key-filing?.tsrc=rss",
+          "date": "2026-12-18T04:17:00.000Z"
+        },
+        {
+          "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+          "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures-fall%2C.html?.tsrc=rss",
+          "date": "2026-12-18T04:05:05.000Z"
+        },
+        {
+          "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
+          "link": "https://finance.yahoo.com/technology/ai/articles/foxconn-cooperating-probe-report-nvidia-040237510.html?.tsrc=rss",
+          "date": "2026-12-18T04:02:37.000Z"
+        },
+        {
+          "title": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today",
+          "link": "https://www.fool.com/investing/2026/12/17/if-you-d-invested-usd1-000-in-an-s-and-p-500-etf-10-years-ago-you-d-have-this-much-today/?.tsrc=rss",
+          "date": "2026-12-18T03:50:02.000Z"
+        },
+        {
+          "title": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027",
+          "link": "https://www.fool.com/investing/2026/12/17/prediction-a-usd5-000-investment-in-nvidia-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+          "date": "2026-12-18T03:44:07.000Z"
+        },
+        {
+          "title": "Suze Orman sees Nvidia stock investors facing an S&P 500 problem",
+          "link": "https://www.thestreet.com/investing/stocks/suze-orman-sees-nvidia-stock-investors-facing-sp-500-problem?.tsrc=rss",
+          "date": "2026-12-18T03:33:00.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 376.03,
+      "chg1d": 3.43,
+      "chg5d": 8.09,
+      "chg1m": -1.07,
+      "rsi": 49.4,
+      "macdHist": -2.5,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+          "link": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/?.tsrc=rss",
+          "date": "2026-12-18T02:20:02.000Z"
+        },
+        {
+          "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/?.tsrc=rss",
+          "date": "2026-12-17T23:20:02.000Z"
+        },
+        {
+          "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+          "link": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional?.tsrc=rss",
+          "date": "2026-12-17T22:33:00.000Z"
+        },
+        {
+          "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'",
+          "link": "https://finance.yahoo.com/technology/articles/elon-musks-tesla-cybercab-undercuts-223008308.html?.tsrc=rss",
+          "date": "2026-12-17T22:30:08.000Z"
+        },
+        {
+          "title": "Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
+          "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj&.tsrc=rss",
+          "date": "2026-12-17T21:03:11.000Z"
+        },
+        {
+          "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+          "link": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/?.tsrc=rss",
+          "date": "2026-12-17T20:36:01.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 328.73,
+      "chg1d": 0.66,
+      "chg5d": -3.72,
+      "chg1m": -6.59,
+      "rsi": 35.2,
+      "macdHist": -3.028,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+          "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/?.tsrc=rss",
+          "date": "2026-12-18T00:07:50.000Z"
+        },
+        {
+          "title": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html?.tsrc=rss",
+          "date": "2026-12-17T23:19:25.000Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/?.tsrc=rss",
+          "date": "2026-12-17T23:07:28.000Z"
+        },
+        {
+          "title": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.",
+          "link": "https://finance.yahoo.com/m/fc695bb3-e466-34d9-9280-8a45197801cf/buffett%E2%80%99s-death-brings-change.html?.tsrc=rss",
+          "date": "2026-12-17T22:57:00.000Z"
+        },
+        {
+          "title": "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
+          "link": "https://247wallst.com/investing/2026/12/17/cnbcs-joe-terranova-says-the-best-investors-can-hope-for-right-now-is-market-stabilization/?.tsrc=rss",
+          "date": "2026-12-17T22:07:56.000Z"
+        },
+        {
+          "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
+          "link": "https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/?.tsrc=rss",
+          "date": "2026-12-17T19:58:30.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 439.2,
+      "chg1d": 4,
+      "chg5d": -0.54,
+      "chg1m": -13.24,
+      "rsi": 37.1,
+      "macdHist": -2.934,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Why Microsoft could be the 'best cybersecurity company in the world'",
+          "link": "https://finance.yahoo.com/video/why-microsoft-could-be-the-best-cybersecurity-company-in-the-world-194827189.html?.tsrc=rss",
+          "date": "2026-12-17T19:48:27.000Z"
+        },
+        {
+          "title": "Businesses have a costly reason to take AI automation seriously",
+          "link": "https://www.thestreet.com/technology/businesses-have-a-costly-reason-to-take-ai-automation-seriously?.tsrc=rss",
+          "date": "2026-12-18T03:47:00.000Z"
+        },
+        {
+          "title": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+          "link": "https://www.tikr.com/blog/return-on-invested-capital-moves-to-the-forefront-in-2027-per-eric-sheridan-meta-and-microsoft-have-to-show-it?ref=yahoofinance&tlnk=yf-261217-p824mpcc&.tsrc=rss",
+          "date": "2026-12-17T23:02:27.000Z"
+        },
+        {
+          "title": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
+          "link": "https://finance.yahoo.com/technology/ai/articles/ftc-doj-tighten-antitrust-oversight-225350075.html?.tsrc=rss",
+          "date": "2026-12-17T22:53:50.000Z"
+        },
+        {
+          "title": "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
+          "link": "https://247wallst.com/investing/2026/12/17/cnbcs-joe-terranova-says-the-best-investors-can-hope-for-right-now-is-market-stabilization/?.tsrc=rss",
+          "date": "2026-12-17T22:07:56.000Z"
+        },
+        {
+          "title": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
+          "link": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html?.tsrc=rss",
+          "date": "2026-12-17T19:22:57.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 279.92,
+      "chg1d": 5.23,
+      "chg5d": 2.92,
+      "chg1m": -0.1,
+      "rsi": 47.7,
+      "macdHist": -0.051,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Reddit’s Google risk explained as data deal enters final 120-day stage",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-google-risk-explained-data-023239794.html?.tsrc=rss",
+          "date": "2026-12-18T02:32:39.000Z"
+        },
+        {
+          "title": "Reddit shares slip as Google deal enters final 120-day period, renewal unclear",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-shares-slip-google-deal-022901059.html?.tsrc=rss",
+          "date": "2026-12-18T02:29:01.000Z"
+        },
+        {
+          "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+          "link": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/?.tsrc=rss",
+          "date": "2026-12-18T02:20:02.000Z"
+        },
+        {
+          "title": "Top 5 Debt Free Stocks to Buy for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-5-debt-free-stocks-013508325.html?.tsrc=rss",
+          "date": "2026-12-18T01:35:08.000Z"
+        },
+        {
+          "title": "Could Applied Digital Actually Climb 55%? Or Is Wells Fargo Totally Wrong?",
+          "link": "https://www.tikr.com/blog/could-applied-digital-actually-climb-55-or-is-wells-fargo-totally-wrong?ref=yahoofinance&tlnk=yf-261217-7cfh2wqv&.tsrc=rss",
+          "date": "2026-12-18T00:50:18.000Z"
+        },
+        {
+          "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+          "date": "2026-12-18T00:29:22.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
