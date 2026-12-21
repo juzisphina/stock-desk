@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T04:51:26.879Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 141.22,
+      "chg1d": 2.5,
+      "chg5d": 10.73,
+      "chg1m": -6.45,
+      "rsi": 46.1,
+      "macdHist": 2.202,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-chips-rental-model-could-offer-substantially-more-attractive-economics-bernstein-says-as-ai-export-rules-face-house-test-on-monday/cNdfuYSRadM?.tsrc=rss",
+          "date": "2026-12-21T03:31:09.000Z"
+        },
+        {
+          "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
+          "link": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-down-48-is-it-a-no-brainer-buy-at-usd125-or-a-value-trap/?.tsrc=rss",
+          "date": "2026-12-21T02:31:01.000Z"
+        },
+        {
+          "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+          "link": "https://stocktwits.com/news-articles/markets/equity/spcx-nvda-tsla-mu-orcl-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdfsuBRadF?.tsrc=rss",
+          "date": "2026-12-21T02:20:58.000Z"
+        },
+        {
+          "title": "Citadel Turns ‘Bull-ai-sh’ On AI For First Time Since Summer – Sees AI Agents Driving 2027",
+          "link": "https://stocktwits.com/news-articles/markets/equity/citadel-turns-bull-ai-sh-on-ai-for-first-time-since-summer-sees-ai-agents-driving-2027/cNdfsuPRadn?.tsrc=rss",
+          "date": "2026-12-21T02:20:48.000Z"
+        },
+        {
+          "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+          "link": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/?.tsrc=rss",
+          "date": "2026-12-21T01:09:22.000Z"
+        },
+        {
+          "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
+          "date": "2026-12-20T21:07:03.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 393.33,
+      "chg1d": 4.6,
+      "chg5d": 12.65,
+      "chg1m": 2.5,
+      "rsi": 55.3,
+      "macdHist": -0.286,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
+          "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tesla-granny-shot-musk-used-model-s-and-x-outpricing-new-ones/cNdfsD4Rad8?.tsrc=rss",
+          "date": "2026-12-21T02:23:01.000Z"
+        },
+        {
+          "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+          "link": "https://stocktwits.com/news-articles/markets/equity/spcx-nvda-tsla-mu-orcl-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdfsuBRadF?.tsrc=rss",
+          "date": "2026-12-21T02:20:58.000Z"
+        },
+        {
+          "title": "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
+          "link": "https://www.fool.com/investing/2026/12/20/tesla-s-year-end-delivery-report-is-expected-in-about-2-weeks-history-says-what-happened-to-the-stock-after-the-last-5/?.tsrc=rss",
+          "date": "2026-12-21T01:12:01.000Z"
+        },
+        {
+          "title": "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
+          "link": "https://www.tikr.com/blog/musk-tesla-self-driving-is-incredible-joe-rogan-just-gave-fsd-the-ad-campaign-tesla-never-paid-for?ref=yahoofinance&tlnk=yf-261220-whx5rqcg&.tsrc=rss",
+          "date": "2026-12-20T22:52:04.000Z"
+        },
+        {
+          "title": "‘Tesla Stock Price Is Too High IMO’: Elon Musk Wiped $14 Billion Off His Own Company With One Tweet — Investors Who Ignored Him Are Up 647%",
+          "link": "https://www.barchart.com/story/news/9371755/tesla-stock-price-is-too-high-imo-elon-musk-wiped-14-billion-off-his-own-company-with-one-tweet-investors-who-ignored-him-are-up-647?.tsrc=rss",
+          "date": "2026-12-20T15:48:37.000Z"
+        },
+        {
+          "title": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-sunrun-run-fell-58-150841752.html?.tsrc=rss",
+          "date": "2026-12-20T15:08:41.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 337.76,
+      "chg1d": 2.75,
+      "chg5d": -0.26,
+      "chg1m": -4.17,
+      "rsi": 45.4,
+      "macdHist": -2.203,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
+          "link": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "date": "2026-12-20T22:09:08.000Z"
+        },
+        {
+          "title": "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.",
+          "link": "https://www.barchart.com/story/news/9372424/apple-has-given-micron-an-8-5-billion-opportunity-3-missing-details-matter-for-mu-stock?.tsrc=rss",
+          "date": "2026-12-20T18:30:03.000Z"
+        },
+        {
+          "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+          "link": "https://247wallst.com/investing/2026/12/20/steve-liesman-says-americans-feel-better-than-any-time-since-february-retirees-with-1-million-should-watch-one-number-instead/?.tsrc=rss",
+          "date": "2026-12-20T18:07:25.000Z"
+        },
+        {
+          "title": "A 63-Year-Old Will Put $400,000 Into Goldman’s Nasdaq-100 Premium Income ETF. Here’s Her Monthly Check at Its Latest Payout",
+          "link": "https://247wallst.com/investing/etf/2026/12/20/a-63-year-old-will-put-400000-into-goldmans-nasdaq-100-premium-income-etf-heres-her-monthly-check-at-its-latest-payout/?.tsrc=rss",
+          "date": "2026-12-20T17:03:01.000Z"
+        },
+        {
+          "title": "Opinion: AI Will Be “15 to 20 Percent” of Apple Services, per Dan Ives. Time to Buy?",
+          "link": "https://www.tikr.com/blog/opinion-ai-will-be-15-to-20-percent-of-apple-services-per-dan-ives-time-to-buy?ref=yahoofinance&tlnk=yf-261220-vc6w77pv&.tsrc=rss",
+          "date": "2026-12-20T13:05:29.000Z"
+        },
+        {
+          "title": "Prediction: This Will Be the First Stock to Reach a $4 Trillion Valuation in 2027",
+          "link": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-first-stock-to-reach-a-usd4-trillion-valuation-in-2027/?.tsrc=rss",
+          "date": "2026-12-20T11:20:02.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 452.15,
+      "chg1d": 2.95,
+      "chg5d": 2.78,
+      "chg1m": -11.04,
+      "rsi": 43.2,
+      "macdHist": -0.788,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up.",
+          "link": "https://www.barchart.com/story/news/9371879/1-000-in-iren-stock-at-its-peak-is-now-worth-about-174-its-9-7-billion-microsoft-deal-explains-why-bulls-havent-given-up?.tsrc=rss",
+          "date": "2026-12-20T16:30:03.000Z"
+        },
+        {
+          "title": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
+          "link": "https://www.tikr.com/blog/bill-ackman-calls-stocks-stupid-cheap-yet-passed-on-nvidia-so-are-its-margins-safe?ref=yahoofinance&tlnk=yf-261220-jg336m53&.tsrc=rss",
+          "date": "2026-12-20T13:53:12.000Z"
+        },
+        {
+          "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+          "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html?.tsrc=rss",
+          "date": "2026-12-20T09:30:10.000Z"
+        },
+        {
+          "title": "Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight",
+          "link": "https://www.tikr.com/blog/opinion-ai-will-be-30-40-of-it-budgets-per-dan-ives-microsoft-collects-salesforce-has-to-fight?ref=yahoofinance&tlnk=yf-261220-r465m5vv&.tsrc=rss",
+          "date": "2026-12-20T08:09:25.000Z"
+        },
+        {
+          "title": "Microsoft and National Grid at odds over UK data centre rules",
+          "link": "https://uk.finance.yahoo.com/news/microsoft-national-grid-odds-over-063000940.html?.tsrc=rss",
+          "date": "2026-12-20T06:30:00.000Z"
+        },
+        {
+          "title": "Microsoft has a $33 billion business investors may overlook",
+          "link": "https://www.thestreet.com/investing/microsoft-has-a-33-billion-business-investors-may-overlook?.tsrc=rss",
+          "date": "2026-12-20T03:33:00.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 282.49,
+      "chg1d": 0.92,
+      "chg5d": 5.07,
+      "chg1m": 0.02,
+      "rsi": 49.4,
+      "macdHist": 0.806,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dow-futures-slip-s-and-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/cNdfvjtRadu?.tsrc=rss",
+          "date": "2026-12-21T04:01:33.000Z"
+        },
+        {
+          "title": "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
+          "link": "https://www.tikr.com/blog/musk-all-signs-suggest-grok-4-9-will-be-strong-due-in-about-a-month-anthropic-should-watch-january?ref=yahoofinance&tlnk=yf-261220-jhr3xwjw&.tsrc=rss",
+          "date": "2026-12-20T21:04:55.000Z"
+        },
+        {
+          "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+          "link": "https://247wallst.com/investing/2026/12/20/waymo-wants-robotaxis-in-new-york-what-it-means-for-uber-stock/?.tsrc=rss",
+          "date": "2026-12-20T17:28:27.000Z"
+        },
+        {
+          "title": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+          "link": "https://www.tikr.com/blog/opinion-what-youtube-did-to-netflix-meta-may-do-to-youtube-per-scott-galloway-thats-a-big-risk-for-alphabet?ref=yahoofinance&tlnk=yf-261220-qjc95gvh&.tsrc=rss",
+          "date": "2026-12-20T15:50:21.000Z"
+        },
+        {
+          "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+          "link": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/?.tsrc=rss",
+          "date": "2026-12-20T15:38:30.000Z"
+        },
+        {
+          "title": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
+          "link": "https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/?.tsrc=rss",
+          "date": "2026-12-20T15:23:03.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
