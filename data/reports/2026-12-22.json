@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T10:58:31.430Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 141.44,
+      "chg1d": 0.16,
+      "chg5d": 14.42,
+      "chg1m": -3.11,
+      "rsi": 46.2,
+      "macdHist": 2.919,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
+          "link": "https://finance.yahoo.com/markets/article/trump-held-millions-in-nvidia-just-before-scrutiny-intensified-and-stock-foundered-100000227.html?.tsrc=rss",
+          "date": "2026-12-22T10:00:00.000Z"
+        },
+        {
+          "title": "The 1 Warren Buffett-Approved Investment to Buy Before 2027. (It Could Turn $1,000 Now into $1 Million Down the Road.)",
+          "link": "https://www.fool.com/investing/2026/12/22/the-1-warren-buffett-approved-investment-to-buy-before-2027-it-could-turn-usd1-000-now-into-usd1-million-down-the-road/?.tsrc=rss",
+          "date": "2026-12-22T10:35:01.000Z"
+        },
+        {
+          "title": "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen.",
+          "link": "https://www.fool.com/investing/2026/12/22/will-the-stock-market-crash-in-2027-here-s-what-the-data-suggests-will-happen/?.tsrc=rss",
+          "date": "2026-12-22T10:35:01.000Z"
+        },
+        {
+          "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+          "link": "https://www.fool.com/investing/2026/12/22/better-bargain-ai-stock-for-2027-nvidia-vs-alphabet/?.tsrc=rss",
+          "date": "2026-12-22T10:30:01.000Z"
+        },
+        {
+          "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now",
+          "link": "https://www.fool.com/investing/2026/12/22/3-artificial-intelligence-ai-stocks-that-could-be-worth-more-than-nvidia-10-years-from-now/?.tsrc=rss",
+          "date": "2026-12-22T10:11:02.000Z"
+        },
+        {
+          "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
+          "link": "https://www.fool.com/investing/2026/12/22/nvidia-stock-bad-news-from-broadcom-ceo-hock-tan/?.tsrc=rss",
+          "date": "2026-12-22T10:08:01.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 391.54,
+      "chg1d": -0.46,
+      "chg5d": 7.99,
+      "chg1m": 4.58,
+      "rsi": 54.6,
+      "macdHist": 1.032,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+          "link": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/?.tsrc=rss",
+          "date": "2026-12-22T01:20:02.000Z"
+        },
+        {
+          "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+          "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/?.tsrc=rss",
+          "date": "2026-12-22T00:05:01.000Z"
+        },
+        {
+          "title": "See The Metropolitan, the redevelopment of Metrocenter",
+          "link": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/?.tsrc=rss",
+          "date": "2026-12-21T23:59:12.000Z"
+        },
+        {
+          "title": "A $40 Million Reason to Buy Tesla Stock Today",
+          "link": "https://www.barchart.com/story/news/9385144/a-40-million-reason-to-buy-tesla-stock-today?.tsrc=rss",
+          "date": "2026-12-21T21:07:19.000Z"
+        },
+        {
+          "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
+          "link": "https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/?.tsrc=rss",
+          "date": "2026-12-21T21:05:01.000Z"
+        },
+        {
+          "title": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
+          "link": "https://stocktwits.com/news-articles/markets/equity/uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/cNdQmMQRaES?.tsrc=rss",
+          "date": "2026-12-21T21:03:57.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 342.01,
+      "chg1d": 1.26,
+      "chg5d": 2.81,
+      "chg1m": -2.06,
+      "rsi": 49.4,
+      "macdHist": -1.281,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Should You Buy the Best-Performing Magnificent Seven Stock of 2026?",
+          "link": "https://www.fool.com/investing/2026/12/22/should-you-buy-the-best-performing-magnificent-seven-stock-of-2026/?.tsrc=rss",
+          "date": "2026-12-22T08:05:02.000Z"
+        },
+        {
+          "title": "Trump: “You Do Business in India, There’s No More Tariffs.” What About Apple’s iPhones?",
+          "link": "https://www.tikr.com/blog/trump-you-do-business-in-india-theres-no-more-tariffs-what-about-apples-iphones?ref=yahoofinance&tlnk=yf-261222-p4p9rqxh&.tsrc=rss",
+          "date": "2026-12-22T06:27:25.000Z"
+        },
+        {
+          "title": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
+          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-steve-eisman-nvidia-micron-apple-2026-stock-bets/cNdh37lRa4R?.tsrc=rss",
+          "date": "2026-12-22T06:15:06.000Z"
+        },
+        {
+          "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+          "link": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/?.tsrc=rss",
+          "date": "2026-12-22T02:03:57.000Z"
+        },
+        {
+          "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+          "link": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/?.tsrc=rss",
+          "date": "2026-12-21T23:20:02.000Z"
+        },
+        {
+          "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
+          "link": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/?.tsrc=rss",
+          "date": "2026-12-21T21:51:48.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 458.76,
+      "chg1d": 1.46,
+      "chg5d": 7.14,
+      "chg1m": -7.93,
+      "rsi": 46,
+      "macdHist": 1.192,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "Big Tech's AI spending kept growing this year: Chart",
+          "link": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html?.tsrc=rss",
+          "date": "2026-12-22T10:00:00.000Z"
+        },
+        {
+          "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
+          "link": "https://www.fool.com/investing/2026/12/22/is-microsoft-stock-a-buy-after-its-best-4-day-run-since-august/?.tsrc=rss",
+          "date": "2026-12-22T08:28:01.000Z"
+        },
+        {
+          "title": "“We’re Living on Borrowed Time,” Warns Microsoft President Brad Smith. AI Hackers Hit Nearly 80 Other Agencies After Microsoft Flaw",
+          "link": "https://www.tikr.com/blog/were-living-on-borrowed-time-warns-microsoft-president-brad-smith-ai-hackers-hit-nearly-80-other-agencies-after-microsoft-flaw?ref=yahoofinance&tlnk=yf-261222-65644wqx&.tsrc=rss",
+          "date": "2026-12-22T06:23:38.000Z"
+        },
+        {
+          "title": "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk",
+          "link": "https://www.tikr.com/blog/opinion-2027-will-be-a-show-me-market-for-tech-microsoft-and-meta-have-to-deliver-not-talk?ref=yahoofinance&tlnk=yf-261222-58w7p6v9&.tsrc=rss",
+          "date": "2026-12-22T05:56:55.000Z"
+        },
+        {
+          "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss",
+          "date": "2026-12-22T02:09:10.000Z"
+        },
+        {
+          "title": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
+          "link": "https://247wallst.com/investing/2026/12/21/we-should-not-have-transition-of-value-from-one-generation-to-the-next-says-microsoft-ai-ceo-mustafa-suleyman-who-just-called-for-a-massive-inheritance-tax-increase-a-68-year-old-widow-with-2/?.tsrc=rss",
+          "date": "2026-12-22T01:17:00.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 290.16,
+      "chg1d": 2.72,
+      "chg5d": 8.84,
+      "chg1m": 6.42,
+      "rsi": 54.2,
+      "macdHist": 1.853,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+          "link": "https://www.fool.com/investing/2026/12/22/better-bargain-ai-stock-for-2027-nvidia-vs-alphabet/?.tsrc=rss",
+          "date": "2026-12-22T10:30:01.000Z"
+        },
+        {
+          "title": "1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid",
+          "link": "https://www.fool.com/investing/2026/12/22/1-magnificent-seven-stock-to-buy-confidently-in-2027-and-2-to-avoid/?.tsrc=rss",
+          "date": "2026-12-22T10:21:01.000Z"
+        },
+        {
+          "title": "Big Tech's AI spending kept growing this year: Chart",
+          "link": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html?.tsrc=rss",
+          "date": "2026-12-22T10:00:00.000Z"
+        },
+        {
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+          "link": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html?.tsrc=rss",
+          "date": "2026-12-21T21:48:47.000Z"
+        },
+        {
+          "title": "TokenEase Launches Unified AI API Platform With No Top-Up Fees and Pay-As-You-Go Access to Leading AI Models",
+          "link": "https://finance.yahoo.com/technology/ai/articles/tokenease-launches-unified-ai-api-083300977.html?.tsrc=rss",
+          "date": "2026-12-22T08:33:00.000Z"
+        },
+        {
+          "title": "DoorDash Just Gained 15% in a Month: Take Profits, or Buy More?",
+          "link": "https://www.tikr.com/blog/doordash-just-gained-15-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-g22v6hcr&.tsrc=rss",
+          "date": "2026-12-22T06:23:26.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
