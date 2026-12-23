@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T11:08:17.265Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 141.44,
+      "chg1d": 0.16,
+      "chg5d": 14.42,
+      "chg1m": -3.11,
+      "rsi": 46.2,
+      "macdHist": 2.919,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
+          "link": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html?.tsrc=rss",
+          "date": "2026-12-23T11:00:00.000Z"
+        },
+        {
+          "title": "Google, Amazon, Nvidia — the companies other companies talked about the most this year",
+          "link": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html?.tsrc=rss",
+          "date": "2026-12-23T11:00:00.000Z"
+        },
+        {
+          "title": "The Best Stocks to Invest $1,000 in Right Now",
+          "link": "https://www.fool.com/investing/2026/12/23/the-best-stocks-to-invest-1000-in-right-now/?.tsrc=rss",
+          "date": "2026-12-23T10:57:02.000Z"
+        },
+        {
+          "title": "AI Caution Churns Asian Stock Markets",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-caution-churns-asian-stock-103818842.html?.tsrc=rss",
+          "date": "2026-12-23T10:38:18.000Z"
+        },
+        {
+          "title": "The Stock Market Just Flashed a Rare Signal You Probably Missed. History Says a Big Move Is Coming in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/23/stock-market-flashed-rare-signal-big-move-coming-2027/?.tsrc=rss",
+          "date": "2026-12-23T10:32:01.000Z"
+        },
+        {
+          "title": "If You Only Make 1 Investing Move in 2027, History Says It Should Be This",
+          "link": "https://www.fool.com/investing/2026/12/23/if-you-only-make-1-investing-move-in-2027-history-says-it-should-be-this/?.tsrc=rss",
+          "date": "2026-12-23T10:26:01.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 391.54,
+      "chg1d": -0.46,
+      "chg5d": 7.99,
+      "chg1m": 4.58,
+      "rsi": 54.6,
+      "macdHist": 1.031,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+          "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
+          "date": "2026-12-23T09:30:00.000Z"
+        },
+        {
+          "title": "The Zacks Analyst Blog Highlights Tesla, J&J XPeng and Li Auto",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-072600547.html?.tsrc=rss",
+          "date": "2026-12-23T07:26:00.000Z"
+        },
+        {
+          "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss",
+          "date": "2026-12-23T04:42:14.000Z"
+        },
+        {
+          "title": "Piper Sandler Raises Its Tesla Target to $490. Is It Still Too Low?",
+          "link": "https://www.tikr.com/blog/piper-sandler-raises-its-tesla-target-to-490-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261223-xp2wjffm&.tsrc=rss",
+          "date": "2026-12-23T04:37:39.000Z"
+        },
+        {
+          "title": "NIO Stock Trails TSLA, RIVN, LI In 2026 — The EV Maker Is Betting On CATL And Tesla-Style Battery Tech For 2027 Comeback",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nio-stock-trails-tsla-rivn-li-2026-betting-catl-tesla-style-battery-tech-2027/cNdKJCuRaI8?.tsrc=rss",
+          "date": "2026-12-23T04:07:51.000Z"
+        },
+        {
+          "title": "Moderna Stock’s 745% Surge Beats Tesla’s Historic 2020 Rally — Here’s How One Strategist Is Playing MRNA Into 2027",
+          "link": "https://stocktwits.com/news-articles/markets/equity/moderna-stock-s-745-surge-beats-tesla-s-historic-2020-rally-here-s-how-one-strategist-is-playing-mrna-into-2027/cNdK7WaRaIV?.tsrc=rss",
+          "date": "2026-12-23T03:46:42.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 342.01,
+      "chg1d": 1.26,
+      "chg5d": 2.81,
+      "chg1m": -2.06,
+      "rsi": 49.4,
+      "macdHist": -1.281,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "Prediction: A $10,000 Investment in Apple Made Now Will Be Worth This Much by 2030",
+          "link": "https://www.fool.com/investing/2026/12/23/prediction-a-usd10-000-investment-in-apple-made-now-will-be-worth-this-much-by-2030/?.tsrc=rss",
+          "date": "2026-12-23T10:18:02.000Z"
+        },
+        {
+          "title": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before",
+          "link": "https://247wallst.com/personal-finance/2026/12/23/california-voters-made-its-12-3-top-rate-permanent-a-64-year-old-moving-to-reno-with-2-million-of-apple-stock-sells-the-week-after-the-move-not-the-week-before/?.tsrc=rss",
+          "date": "2026-12-23T10:09:29.000Z"
+        },
+        {
+          "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+          "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
+          "date": "2026-12-23T01:27:22.000Z"
+        },
+        {
+          "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+          "link": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/?.tsrc=rss",
+          "date": "2026-12-23T00:36:01.000Z"
+        },
+        {
+          "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+          "date": "2026-12-23T00:36:01.000Z"
+        },
+        {
+          "title": "Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-fully-valued-ai-001312696.html?.tsrc=rss",
+          "date": "2026-12-23T00:13:12.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 458.76,
+      "chg1d": 1.46,
+      "chg5d": 7.14,
+      "chg1m": -7.93,
+      "rsi": 46,
+      "macdHist": 1.193,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "Microsoft’s Copilot Seat Growth Slowed to About 15% Last Quarter. It “Has Halted,” per Dan Nathan. Can AI Payback Survive?",
+          "link": "https://www.tikr.com/blog/microsofts-copilot-seat-growth-slowed-to-about-15-last-quarter-it-has-halted-per-dan-nathan-can-ai-payback-survive?ref=yahoofinance&tlnk=yf-261223-rw5v7crm&.tsrc=rss",
+          "date": "2026-12-23T07:50:43.000Z"
+        },
+        {
+          "title": "Two Thirds of Companies Build AI Agents, but “Only 10 Percent Have Deployed” Widely, Sterner Says. Microsoft Can Sell",
+          "link": "https://www.tikr.com/blog/two-thirds-of-companies-build-ai-agents-but-only-10-percent-have-deployed-widely-sterner-says-microsoft-can-sell?ref=yahoofinance&tlnk=yf-261223-vvwjmcjg&.tsrc=rss",
+          "date": "2026-12-23T07:47:01.000Z"
+        },
+        {
+          "title": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
+          "link": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html?.tsrc=rss",
+          "date": "2026-12-23T03:10:38.000Z"
+        },
+        {
+          "title": "A $93 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
+          "link": "https://www.tikr.com/blog/a-93-billion-hedge-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261222-8x2gwfv6&.tsrc=rss",
+          "date": "2026-12-22T18:05:39.000Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?.tsrc=rss",
+          "date": "2026-12-22T22:28:02.000Z"
+        },
+        {
+          "title": "Anthropic Makes Bold Move Amid Stock Selloff",
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-makes-bold-move-amid-175353500.html?.tsrc=rss",
+          "date": "2026-12-22T17:53:53.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 290.16,
+      "chg1d": 2.72,
+      "chg5d": 8.84,
+      "chg1m": 6.42,
+      "rsi": 54.2,
+      "macdHist": 1.853,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Google, Amazon, Nvidia — the companies other companies talked about the most this year",
+          "link": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html?.tsrc=rss",
+          "date": "2026-12-23T11:00:00.000Z"
+        },
+        {
+          "title": "Waymo Faces Possible $2.5 Million California Fine Over Unaccompanied Minor Riders",
+          "link": "https://finance.yahoo.com/technology/articles/waymo-faces-possible-2-5-094801744.html?.tsrc=rss",
+          "date": "2026-12-23T09:48:01.000Z"
+        },
+        {
+          "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+          "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
+          "date": "2026-12-23T09:30:00.000Z"
+        },
+        {
+          "title": "Phrasly Relaunches Human Auto Typer Chrome Extension with AI Humanizer and AI Detector",
+          "link": "https://finance.yahoo.com/technology/ai/articles/phrasly-relaunches-human-auto-typer-075000039.html?.tsrc=rss",
+          "date": "2026-12-23T07:50:00.000Z"
+        },
+        {
+          "title": "AI Investment Is Worth “Close to a Percentage Point” of US GDP Growth. Slowing It Hurts Nvidia and the Economy",
+          "link": "https://www.tikr.com/blog/ai-investment-is-worth-close-to-a-percentage-point-of-us-gdp-growth-slowing-it-hurts-nvidia-and-the-economy?ref=yahoofinance&tlnk=yf-261223-ch26g3qr&.tsrc=rss",
+          "date": "2026-12-23T07:48:02.000Z"
+        },
+        {
+          "title": "Anthropic and OpenAI “Don’t Have the Balance Sheets to Withstand a Price War,” per Steve Eisman. That’s Great News for Alphabet",
+          "link": "https://www.tikr.com/blog/anthropic-and-openai-dont-have-the-balance-sheets-to-withstand-a-price-war-per-steve-eisman-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261223-2gj6h2wf&.tsrc=rss",
+          "date": "2026-12-23T04:52:02.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
