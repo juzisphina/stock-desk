@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T11:09:30.971Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 140.81,
+      "chg1d": 4.36,
+      "chg5d": 14.22,
+      "chg1m": -14.69,
+      "rsi": 46.7,
+      "macdHist": 3.266,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Could a $10,000 Investment in Nvidia Set You Up for Life?",
+          "link": "https://www.fool.com/investing/2026/12/24/could-a-usd10-000-investment-in-nvidia-set-you-up-for-life/?.tsrc=rss",
+          "date": "2026-12-24T10:26:01.000Z"
+        },
+        {
+          "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
+          "link": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/?.tsrc=rss",
+          "date": "2026-12-24T10:05:01.000Z"
+        },
+        {
+          "title": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now",
+          "link": "https://www.fool.com/investing/2026/12/24/nvidia-s-next-big-catalyst-has-arrived-making-the-stock-a-no-brainer-buy-right-now/?.tsrc=rss",
+          "date": "2026-12-24T09:26:01.000Z"
+        },
+        {
+          "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
+          "link": "https://stocktwits.com/news-articles/markets/equity/sp500-8000-2027-outlook-dryden-pence-ai-stock-picks-nvda-avgo-amzn/cNdk8WLRa7x?.tsrc=rss",
+          "date": "2026-12-24T09:17:50.000Z"
+        },
+        {
+          "title": "Is the Stock Market Overvalued Heading Into 2027? Here's What the Data Suggests.",
+          "link": "https://www.fool.com/investing/2026/12/24/stock-market-overvalued-heading-in-2027-what-data-suggests/?.tsrc=rss",
+          "date": "2026-12-24T09:15:02.000Z"
+        },
+        {
+          "title": "Trump warns China chip curbs bill risks trade war",
+          "link": "http://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/?.tsrc=rss",
+          "date": "2026-12-24T08:51:23.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 394.02,
+      "chg1d": 0.47,
+      "chg5d": 8.38,
+      "chg1m": 2.22,
+      "rsi": 55.5,
+      "macdHist": 2.439,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Tesla delivers its first Cybercab to a private owner",
+          "link": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html?.tsrc=rss",
+          "date": "2026-12-23T21:47:17.000Z"
+        },
+        {
+          "title": "Cybercabs Are “Quickly Becoming My Daily Driver,” Says Uber Co-Founder Travis Kalanick. That’s a Warning for Uber",
+          "link": "https://www.tikr.com/blog/cybercabs-are-quickly-becoming-my-daily-driver-says-uber-co-founder-travis-kalanick-thats-a-warning-for-uber?ref=yahoofinance&tlnk=yf-261224-2vxw6v69&.tsrc=rss",
+          "date": "2026-12-24T10:10:17.000Z"
+        },
+        {
+          "title": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
+          "link": "https://www.fool.com/investing/2026/12/23/rivian-reports-fourth-quarter-deliveries-in-early-january-heres-the-number-that-would-change-my-mind-about-the-stock/?.tsrc=rss",
+          "date": "2026-12-24T04:05:02.000Z"
+        },
+        {
+          "title": "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-may-pulling-plug-033006064.html?.tsrc=rss",
+          "date": "2026-12-24T03:30:06.000Z"
+        },
+        {
+          "title": "SpaceX Will Raise Tesla’s Lifetime Capital “Every Three Months,” per Jim Chanos. Its Reported $250 Billion Nvidia Bill Is Why",
+          "link": "https://www.tikr.com/blog/spacex-will-raise-teslas-lifetime-capital-every-three-months-per-jim-chanos-its-reported-250-billion-nvidia-bill-is-why?ref=yahoofinance&tlnk=yf-261224-rw6cwxfv&.tsrc=rss",
+          "date": "2026-12-24T03:27:27.000Z"
+        },
+        {
+          "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+          "link": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P?.tsrc=rss",
+          "date": "2026-12-23T23:39:20.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 342.43,
+      "chg1d": 0.26,
+      "chg5d": 4.86,
+      "chg1m": -1.91,
+      "rsi": 49.8,
+      "macdHist": -0.133,
+      "macdTrend": "空頭減弱",
+      "news": [
+        {
+          "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
+          "link": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/?.tsrc=rss",
+          "date": "2026-12-24T10:05:01.000Z"
+        },
+        {
+          "title": "Former Wall Street Analyst's ONYX Develops Software to Simplify Social Media Content Creation for Businesses",
+          "link": "https://finance.yahoo.com/small-business/articles/former-wall-street-analysts-onyx-071700648.html?.tsrc=rss",
+          "date": "2026-12-24T07:17:00.000Z"
+        },
+        {
+          "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
+          "link": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70?.tsrc=rss",
+          "date": "2026-12-24T05:22:47.000Z"
+        },
+        {
+          "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html?.tsrc=rss",
+          "date": "2026-12-23T20:55:15.000Z"
+        },
+        {
+          "title": "Here’s What Fueled Apple’s (AAPL) Outperformance in Q3",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html?.tsrc=rss",
+          "date": "2026-12-23T18:31:00.000Z"
+        },
+        {
+          "title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
+          "link": "https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/?.tsrc=rss",
+          "date": "2026-12-23T17:20:03.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 460.21,
+      "chg1d": 0.28,
+      "chg5d": 8.98,
+      "chg1m": -6.56,
+      "rsi": 46.7,
+      "macdHist": 3.515,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
+          "link": "https://finance.yahoo.com/technology/ai/articles/openai-resumes-experimental-ai-model-090424247.html?.tsrc=rss",
+          "date": "2026-12-24T09:04:24.000Z"
+        },
+        {
+          "title": "ChatGPT faces backlash over a change to its $20 subscription",
+          "link": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription?.tsrc=rss",
+          "date": "2026-12-23T22:47:00.000Z"
+        },
+        {
+          "title": "Microsoft CEO flags a costly new threat facing businesses",
+          "link": "https://www.thestreet.com/technology/microsoft-ceo-flags-cybersecurity-ai-attacks?.tsrc=rss",
+          "date": "2026-12-23T22:17:00.000Z"
+        },
+        {
+          "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "date": "2026-12-23T19:00:11.000Z"
+        },
+        {
+          "title": "Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here?",
+          "link": "https://www.barchart.com/story/news/9417003/unusual-put-option-activity-in-microsoft-ahead-of-earnings-next-month-is-msft-too-cheap-here?.tsrc=rss",
+          "date": "2026-12-23T18:30:03.000Z"
+        },
+        {
+          "title": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/azure-cloud-strength-ai-adoption-181907259.html?.tsrc=rss",
+          "date": "2026-12-23T18:19:07.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 289.42,
+      "chg1d": -0.17,
+      "chg5d": 8.8,
+      "chg1m": 2.59,
+      "rsi": 53.6,
+      "macdHist": 2.724,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
+          "link": "https://www.proactiveinvestors.com/companies/news/1104075/yorkville-ives-maintains-outperform-rating-on-alphabet-with-400-target-as-cloud-and-tpus-drive-growth-1104075.html?.tsrc=rss",
+          "date": "2026-12-24T10:30:00.000Z"
+        },
+        {
+          "title": "Wall Street Wrap – Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
+          "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc?.tsrc=rss",
+          "date": "2026-12-24T10:25:19.000Z"
+        },
+        {
+          "title": "Warren Buffett's Successor, Greg Abel, Is Entering 2027 With 56% of Berkshire Hathaway's $343 Billion Portfolio in 4 Proven Winners",
+          "link": "https://www.fool.com/investing/2026/12/24/warren-buffett-successor-greg-abel-entering-2027-with-56-berkshire-hathaway-343-billion-portfolio-4-proven-winners/?.tsrc=rss",
+          "date": "2026-12-24T10:24:02.000Z"
+        },
+        {
+          "title": "Update: Waymo Faces Possible $2.5 Million California Fine Over Unaccompanied Minor Riders",
+          "link": "https://finance.yahoo.com/technology/articles/waymo-faces-possible-2-5-101002608.html?.tsrc=rss",
+          "date": "2026-12-24T10:10:02.000Z"
+        },
+        {
+          "title": "Anthropic’s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google’s Gemini Models",
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-claude-opus-5-6-091100971.html?.tsrc=rss",
+          "date": "2026-12-24T09:11:00.000Z"
+        },
+        {
+          "title": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
+          "link": "https://www.fool.com/investing/2026/12/24/1-number-tells-me-alphabets-stock-has-never-been-this-cheap-before-but-there-s-a-catch/?.tsrc=rss",
+          "date": "2026-12-24T06:49:02.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
