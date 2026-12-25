@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T11:18:36.403Z",
+  "ai": false,
+  "model": null,
+  "overview": "",
+  "stocks": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "price": 141.83,
+      "chg1d": 0.72,
+      "chg5d": 2.95,
+      "chg1m": -8.72,
+      "rsi": 47.4,
+      "macdHist": 3.483,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+          "link": "https://www.fool.com/investing/2026/12/25/4-stocks-with-50-upside-buy-before-2027-wall-street/?.tsrc=rss",
+          "date": "2026-12-25T10:32:01.000Z"
+        },
+        {
+          "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/?.tsrc=rss",
+          "date": "2026-12-25T10:29:02.000Z"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street",
+          "link": "https://www.fool.com/investing/2026/12/25/artificial-intelligence-ai-stocks-with-upside-wall-street-nvidia-marvell/?.tsrc=rss",
+          "date": "2026-12-25T10:29:02.000Z"
+        },
+        {
+          "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
+          "link": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance&tlnk=yf-261225-4xr2923v&.tsrc=rss",
+          "date": "2026-12-25T10:12:39.000Z"
+        },
+        {
+          "title": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
+          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html?.tsrc=rss",
+          "date": "2026-12-25T10:07:01.000Z"
+        },
+        {
+          "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+          "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
+          "date": "2026-12-25T09:30:02.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:TSLA",
+      "price": 393.52,
+      "chg1d": -0.13,
+      "chg5d": 4.65,
+      "chg1m": 2.3,
+      "rsi": 55.3,
+      "macdHist": 2.653,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+          "link": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473&.tsrc=rss",
+          "date": "2026-12-25T09:55:06.000Z"
+        },
+        {
+          "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+          "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
+          "date": "2026-12-25T09:30:02.000Z"
+        },
+        {
+          "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+          "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/?.tsrc=rss",
+          "date": "2026-12-25T03:05:01.000Z"
+        },
+        {
+          "title": "Uber founder sends Elon Musk a rare message",
+          "link": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab?.tsrc=rss",
+          "date": "2026-12-25T02:37:00.000Z"
+        },
+        {
+          "title": "Tesla Plans Thousands of New Jobs in Germany’s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
+          "link": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html?.tsrc=rss",
+          "date": "2026-12-25T01:30:04.000Z"
+        },
+        {
+          "title": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
+          "link": "https://www.tikr.com/blog/musk-thinks-cybercab-could-hit-200-miles-per-gallon-equivalent-that-widens-teslas-robotaxi-cost-edge?ref=yahoofinance&tlnk=yf-261224-vg39hqmv&.tsrc=rss",
+          "date": "2026-12-24T21:45:20.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "price": 345.67,
+      "chg1d": 0.95,
+      "chg5d": 5.15,
+      "chg1m": -2.37,
+      "rsi": 53.1,
+      "macdHist": 0.425,
+      "macdTrend": "黃金交叉",
+      "news": [
+        {
+          "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+          "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
+          "date": "2026-12-25T11:11:01.000Z"
+        },
+        {
+          "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+          "link": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+          "date": "2026-12-24T21:57:02.000Z"
+        },
+        {
+          "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+          "link": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/?.tsrc=rss",
+          "date": "2026-12-24T21:20:02.000Z"
+        },
+        {
+          "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html?.tsrc=rss",
+          "date": "2026-12-24T21:10:23.000Z"
+        },
+        {
+          "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html?.tsrc=rss",
+          "date": "2026-12-24T20:04:46.000Z"
+        },
+        {
+          "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+          "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+          "date": "2026-12-24T18:24:43.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "price": 466.63,
+      "chg1d": 1.4,
+      "chg5d": 6.25,
+      "chg1m": -5.95,
+      "rsi": 49.7,
+      "macdHist": 4.5,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
+          "link": "https://247wallst.com/personal-finance/2026/12/25/3-ways-a-78-year-old-can-cut-the-risk-in-800000-of-microsoft-bought-in-1996-without-selling-it-and-handing-the-kids-a-tax-bill-the-step-up-would-have-erased/?.tsrc=rss",
+          "date": "2026-12-25T09:12:17.000Z"
+        },
+        {
+          "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+          "link": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html?.tsrc=rss",
+          "date": "2026-12-25T04:42:40.000Z"
+        },
+        {
+          "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+          "date": "2026-12-24T23:27:17.000Z"
+        },
+        {
+          "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html?.tsrc=rss",
+          "date": "2026-12-24T21:45:03.000Z"
+        },
+        {
+          "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
+          "link": "https://finance.yahoo.com/technology/ai/articles/openais-latest-experiment-takes-surprising-164618673.html?.tsrc=rss",
+          "date": "2026-12-24T16:46:18.000Z"
+        },
+        {
+          "title": "Microsoft Has More Demand Than It Can Supply",
+          "link": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24?.tsrc=rss",
+          "date": "2026-12-24T16:35:28.000Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NASDAQ:GOOGL",
+      "price": 292.91,
+      "chg1d": 1.21,
+      "chg5d": 4.64,
+      "chg1m": 4.97,
+      "rsi": 56,
+      "macdHist": 3.019,
+      "macdTrend": "多頭增強",
+      "news": [
+        {
+          "title": "Bull of the Day: Marvell Technology (MRVL)",
+          "link": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html?.tsrc=rss",
+          "date": "2026-12-25T08:00:00.000Z"
+        },
+        {
+          "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
+          "link": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv&.tsrc=rss",
+          "date": "2026-12-25T10:20:25.000Z"
+        },
+        {
+          "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
+          "link": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance&tlnk=yf-261225-4xr2923v&.tsrc=rss",
+          "date": "2026-12-25T10:12:39.000Z"
+        },
+        {
+          "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+          "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
+          "date": "2026-12-25T09:30:02.000Z"
+        },
+        {
+          "title": "Data Center Load Could “Grow by 50% or More” at Berkshire’s Iowa Utility. Berkshire Has an AI Play After All",
+          "link": "https://www.tikr.com/blog/data-center-load-could-grow-by-50-or-more-at-berkshires-iowa-utility-berkshire-has-an-ai-play-after-all?ref=yahoofinance&tlnk=yf-261225-9qmj2p3x&.tsrc=rss",
+          "date": "2026-12-25T08:00:44.000Z"
+        },
+        {
+          "title": "Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers",
+          "link": "https://www.tikr.com/blog/nvidia-will-release-a-flagship-larger-2-trillion-ish-model-says-an-nvidia-researcher-now-it-competes-with-its-customers?ref=yahoofinance&tlnk=yf-261225-6f64m94c&.tsrc=rss",
+          "date": "2026-12-25T07:34:40.000Z"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
